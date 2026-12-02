@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9365",
+    "doc-id": "RFC6848",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.5",
+    "orig_text": "<xs:schema\r\n   targetNamespace=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr:ext\"\r\n   xmlns:ca=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr\"\r\n   xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n   xmlns:cae=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr:ext\"\r\n   xmlns:xml=\"http://www.w3.org/XML/1998/namespace\"\r\n   elementFormDefault=\"qualified\" attributeFormDefault=\"unqualified\">\r\n\r\n   <xs:import namespace=\"urn:ietf:params:xml:pidf:geopriv10:civicAddr\"/>",
+    "correct_text": "<xs:schema\r\n   targetNamespace=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr:ext\"\r\n   xmlns:ca=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr\"\r\n   xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n   xmlns:cae=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr:ext\"\r\n   xmlns:xml=\"http://www.w3.org/XML/1998/namespace\"\r\n   elementFormDefault=\"qualified\" attributeFormDefault=\"unqualified\">\r\n\r\n   <xs:import namespace=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr\"/>",
+    "notes": "In Section 5.5, the <xs:import> element omits the \":ns:\" component from the RFC 5139 civic address namespace URN (\"urn:ietf:params:xml:pidf:geopriv10:civicAddr\" instead of \"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr\"), which contradicts the xmlns:ca declaration three lines above and the IANA XML Namespace Registry entry registered by RFC 5139.\r\n\r\nBecause elements PN, MP, STP, and HNP reference type=\"ca:caType\" in namespace \"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr\", conforming W3C XML Schema 1.0 processors reject the normative schema under XSD 1.0 Section 4.2.3 (e.g., libxml2/lxml: \"References from this schema to components in the namespace 'urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr' are not allowed, since not indicated by an import statement.\"). Adding the missing \":ns:\" allows the schema to compile and validate the Section 5.6 examples cleanly.",
+    "submit_date": "2026-11-27",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:13:42"
+  }
+]

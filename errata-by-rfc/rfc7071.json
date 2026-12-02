@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9364",
+    "doc-id": "RFC7071",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "6.3",
+    "orig_text": "{\r\n       \"application\": \"baseball\",\r\n       \"reputons:\" [\r\n         {\r\n           \"rater\": \"baseball-reference.example.com\",\r\n           \"assertion\": \"hits-for-power\",\r\n           \"rated\": \"Alex Rodriguez\",\r\n           \"rating\": 0.99,\r\n           \"sample-size\": 50000\r\n         }\r\n       ]\r\n     }",
+    "correct_text": "{\r\n       \"application\": \"baseball\",\r\n       \"reputons\": [\r\n         {\r\n           \"rater\": \"baseball-reference.example.com\",\r\n           \"assertion\": \"hits-for-power\",\r\n           \"rated\": \"Alex Rodriguez\",\r\n           \"rating\": 0.99,\r\n           \"sample-size\": 50000\r\n         }\r\n       ]\r\n     }",
+    "notes": "In the first baseball application/reputon+json example in Section 6.3 (page 9), the colon separating the member name \"reputons\" from its array value is placed inside the closing double quote (\"reputons:\" [ instead of \"reputons\": [; compare with the second example on page 10 which correctly uses \"reputons\": [). This violates RFC 8259 (and RFC 4627) Section 4 JSON object syntax and causes conforming JSON parsers to reject the example with:\r\n  JSONDecodeError: Expecting ':' delimiter: line 3 column 20 (char 60)",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:13:20"
+  }
+]

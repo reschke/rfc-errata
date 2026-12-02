@@ -28,5 +28,20 @@
     "verifier_id": "",
     "verifier_name": null,
     "update_date": "2026-11-18 18:42:49"
+  },
+  {
+    "errata_id": "9386",
+    "doc-id": "RFC9942",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.2",
+    "orig_text": "inclusion-proof-content = [\r\n\r\n       ; tree size at current Merkle Tree root\r\n       tree-size: uint\r\n\r\n       ; index of leaf in tree\r\n       leaf-index: uint\r\n\r\n       ; path from leaf to current Merkle Tree root\r\n       inclusion-path: [ + bstr ]\r\n   ]\r\n\r\nand in Section 4.3, Figure 1:\r\n\r\n   RFC9162_SHA256_Inclusion_Proof_Content = [\r\n     tree_size: uint,\r\n     leaf_index: uint,\r\n     inclusion_path:[ + bstr ]\r\n   ]",
+    "correct_text": "inclusion-path: [ * bstr ]\r\n\r\nand in Section 4.3, Figure 1:\r\n\r\n     inclusion_path:[ * bstr ]",
+    "notes": "The CDDL requires at least one entry in the inclusion path. RFC 9162 defines a path that has none. RFC 9162 Section 2.1.3.1 says: \"The proof for the single leaf in a tree with a one-element input list D[1] = {d[0]} is empty: PATH(0, {d[0]}) = {}\".\r\n\r\nRFC 9162's own encoding admits that empty path: \"NodeHash inclusion_path<0..2^16-1>;\" (Section 4.12). Its verification algorithm (Section 2.1.3.2) accepts the path as well. With tree_size 1 and leaf_index 0, step 4 runs zero times, sn is 0, and r is the leaf hash, which equals the root, MTH({d[0]}) = HASH(0x00 || d[0]).\r\n\r\nSection 5.2 of RFC 9942 refers to RFC 9162 Section 2.1.3.1 for \"a complete description of this VDS Proof Type\". Yet the \"[ + bstr ]\" in Figures 1 and 3 makes this one valid RFC9162_SHA256 inclusion proof impossible to encode. This is the proof for a tree of size 1, which is the state of any log after its first entry. Today a log either cannot issue a conforming receipt for that state, or issues one with an empty array that a verifier checking the CDDL refuses. A verifier that applies RFC 9162 Section 2.1.3.2 directly accepts it.\r\n\r\nChanging \"+\" to \"*\" in both figures admits the empty path and changes nothing else. Every non-empty path remains valid, and the verification steps in Section 5.2.1 are unchanged. A leaf_index greater than or equal to tree_size still fails under RFC 9162 Section 2.1.3.2 step 1.\r\n\r\nThe consistency path (\"consistency-path: [ + bstr ]\", Section 5.3, Figure 7) is not affected. RFC 9162 Section 2.1.4.1 defines consistency proofs only for 0 < m < n, and those are never empty.",
+    "submit_date": "2026-12-01",
+    "submitter_name": "Nathan Doughty",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:28:16"
   }
 ]

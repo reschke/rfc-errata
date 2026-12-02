@@ -88,5 +88,20 @@
     "verifier_id": "",
     "verifier_name": null,
     "update_date": "2026-08-10 16:29:36"
+  },
+  {
+    "errata_id": "9381",
+    "doc-id": "RFC8288",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "Appendix B.2",
+    "orig_text": "17.  For each relation_type in relation_types:\r\n            1.  Case-normalise relation_type to lowercase.\r\n            2.  Append a link object to links with the target\r\n                target_uri, relation type of relation_type, context of\r\n                context_uri, and target attributes target_attributes.\r\n\r\n   3.  Return links.",
+    "correct_text": "17.  For each relation_type in relation_types:\r\n            1.  Case-normalise relation_type to lowercase.\r\n            2.  Append a link object to links with the target\r\n                target_uri, relation type of relation_type, context of\r\n                context_uri, and target attributes target_attributes.\r\n       18.  If field_value begins with a comma (\",\"), discard that\r\n            character.\r\n\r\n   3.  Return links.",
+    "notes": "Section 3.5 says that this Link field (shown wrapped) is equivalent to\r\ntwo separate Link field lines, one for each link-value:\r\n\r\n   Link: <https://example.org/>; rel=\"start\",\r\n         <https://example.org/index>; rel=\"index\"\r\n\r\nAppendix B.1 returns both links from the separate field lines. For the\r\ncombined field, Appendix B.3 Step 2.12 returns without consuming the\r\ncomma. Appendix B.2 emits the \"start\" link. On the next iteration,\r\nStep 2.2 sees the comma instead of \"<\" and returns without processing\r\nthe \"index\" link.\r\n\r\nStep 2.18 discards a separator comma, if present, after Step 2.17 has\r\nprocessed all relation types for the current link-value. The next\r\niteration's Step 2.1 consumes any following optional whitespace. Commas\r\ninside a target URI or a quoted parameter value are unaffected.\r\n\r\nThis corrects the advisory algorithm for consecutive non-empty\r\nlink-values. It does not change the Link field syntax or the rules for\r\nempty list elements in RFC 7230 Section 7.",
+    "submit_date": "2026-11-28",
+    "submitter_name": "Antun Jurkovikj",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:24:02"
   }
 ]

@@ -28,5 +28,20 @@
     "verifier_id": "",
     "verifier_name": "Suresh Krishnan",
     "update_date": "2019-09-10 16:09:03"
+  },
+  {
+    "errata_id": "9348",
+    "doc-id": "RFC6704",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.1.1, 3.1.4",
+    "orig_text": "Section 3.1.1:\r\n\r\n   If the server supports Forcerenew nonce\r\n   authentication and requires Forcerenew nonce authentication, it will\r\n   insert the FORCERENEW_NONCE_CAPABLE option in the DHCPOFFER.\r\n\r\nSection 3.1.4:\r\n\r\n   DHCP servers that support Forcerenew nonce Protocol\r\n   authentication MUST include the FORCERENEW_NONCE_CAPABLE (145) DHCP\r\n   option in all DHCP Offers, allowing the client to use this capability\r\n   in selecting DHCP servers should multiple Offers arrive.",
+    "correct_text": "Section 3.1.1:\r\n\r\n   If the server supports Forcerenew nonce\r\n   authentication, it will insert the FORCERENEW_NONCE_CAPABLE option\r\n   in the DHCPOFFER.\r\n\r\nSection 3.1.4:\r\n\r\n   DHCP servers that support Forcerenew nonce Protocol\r\n   authentication MUST include the FORCERENEW_NONCE_CAPABLE (145) DHCP\r\n   option in all DHCP Offers to clients that included the option in\r\n   their DHCP Discover, allowing the client to use this capability in\r\n   selecting DHCP servers should multiple Offers arrive.",
+    "notes": "The document gives three different rules for when a server includes\r\nthe FORCERENEW_NONCE_CAPABLE option in a DHCPOFFER: Section 3.1.1 says\r\nthe server includes it if it supports and requires Forcerenew nonce\r\nauthentication, Section 3.1.3 says the server SHOULD NOT include it\r\nunless the client has indicated its capability in a DHCP Discover\r\nmessage, and Section 3.1.4 says a server that supports the protocol\r\nMUST include it in all DHCP Offers.\r\n\r\nThe option in a DHCPOFFER is only useful to clients that support the\r\nprotocol (to select among servers), so the corrected text aligns\r\nSections 3.1.1 and 3.1.4 with Section 3.1.3: a server that supports\r\nthe protocol includes the option in every DHCPOFFER to a client that\r\nindicated its capability, and not otherwise.",
+    "submit_date": "2026-11-26",
+    "submitter_name": "David Härdeman",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:06:03"
   }
 ]

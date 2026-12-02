@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9363",
+    "doc-id": "RFC7808",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.4.1",
+    "orig_text": "{\r\n         \"name\": \"Standard\",\r\n         \"onset\": \"2008-11-02T06:00:00Z\",\r\n         \"utc-offset-from\": -14400,\r\n         \"utc-offset-to\": -18000\r\n       },\r\n     ]\r\n   }",
+    "correct_text": "{\r\n         \"name\": \"Standard\",\r\n         \"onset\": \"2008-11-02T06:00:00Z\",\r\n         \"utc-offset-from\": -14400,\r\n         \"utc-offset-to\": -18000\r\n       }\r\n     ]\r\n   }",
+    "notes": "The expanded JSON data format example in Section 5.4.1 has an extraneous trailing comma after the third object inside the \"observances\" JSON array (\"},\"), immediately before the closing \"]\". Trailing commas are prohibited by RFC 8259 (and RFC 7159) Section 5, causing strict JSON parsers (e.g., Python json.loads) to reject the example with:\r\n  JSONDecodeError: Expecting value: line 22 column 6 (char 542)\r\n\r\nRemoving the trailing comma yields a valid JSON document matching the TZDIST \"expand\" response format.",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:13:03"
+  }
+]

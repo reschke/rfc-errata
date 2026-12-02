@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Gunter Van de Velde",
     "update_date": "2026-11-10 14:25:55"
+  },
+  {
+    "errata_id": "9382",
+    "doc-id": "RFC9776",
+    "errata_status_code": "Verified",
+    "errata_type_code": "Editorial",
+    "section": "6.3",
+    "orig_text": "Group Timer Value",
+    "correct_text": "Source Timer Value",
+    "notes": "RFC3376 correctly has \"Source Timer Value\" as the header of the second column in the table. RFC9776 seems to have mistakenly copied the column headers from section 6.2.2 to section 6.3.",
+    "submit_date": "2026-11-30",
+    "submitter_name": "Thomas Vincent-Cross",
+    "verifier_id": "",
+    "verifier_name": "Madison Church",
+    "update_date": "2026-12-01 16:29:20"
   }
 ]

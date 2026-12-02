@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9360",
+    "doc-id": "RFC7199",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "4.1",
+    "orig_text": "<xs:element name=\"requestPolicyUri\">\r\n       <xs:complexType name=\"empty\"/>\r\n     </xs:element>",
+    "correct_text": "<xs:element name=\"requestPolicyUri\">\r\n       <xs:complexType/>\r\n     </xs:element>",
+    "notes": "In Figure 2 (XML Schema for the Policy URI Extension), <xs:complexType name=\"empty\"/> is declared locally inside <xs:element name=\"requestPolicyUri\">. Per W3C XML Schema 1.0/1.1 Section 3.4.2, a local complexType definition MUST NOT have a \"name\" attribute (the \"name\" attribute is only permitted on global top-level complexType declarations directly under <xs:schema>).\r\n\r\nConforming XML Schema validators (e.g., libxml2 / lxml.etree.XMLSchema) reject the published schema with:\r\n  XMLSchemaParseError: Element '{http://www.w3.org/2001/XMLSchema}complexType': The attribute 'name' is not allowed., line 9\r\n\r\nRemoving name=\"empty\" (<xs:complexType/>) allows the schema to compile cleanly and validate both <requestPolicyUri/> and <policyUri> elements shown in Section 5.",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:11:46"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9353",
+    "doc-id": "RFC9246",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "4.4",
+    "orig_text": "{\r\n     \"generic-metadata-type\": \"MI.UriSigning\"\r\n     \"generic-metadata-value\": {}\r\n   }\r\n\r\n   The following is an example of a URI Signing metadata payload with\r\n   explicit values:\r\n\r\n   {\r\n     \"generic-metadata-type\": \"MI.UriSigning\"\r\n     \"generic-metadata-value\":\r\n       {\r\n         \"enforce\": true,\r\n         \"issuers\": [\"csp\", \"ucdn1\", \"ucdn2\"],\r\n         \"package-attribute\": \"usp\",\r\n         \"jwt-header\":\r\n           {\r\n               \"alg\": \"ES256\",\r\n               \"kid\": \"P5UpOv0eMq1wcxLf7WxIg09JdSYGYFDOWkldueaImf0\"\r\n           }\r\n       }\r\n   }",
+    "correct_text": "{\r\n     \"generic-metadata-type\": \"MI.UriSigning\",\r\n     \"generic-metadata-value\": {}\r\n   }\r\n\r\n   The following is an example of a URI Signing metadata payload with\r\n   explicit values:\r\n\r\n   {\r\n     \"generic-metadata-type\": \"MI.UriSigning\",\r\n     \"generic-metadata-value\":\r\n       {\r\n         \"enforce\": true,\r\n         \"issuers\": [\"csp\", \"ucdn1\", \"ucdn2\"],\r\n         \"package-attribute\": \"usp\",\r\n         \"jwt-header\":\r\n           {\r\n               \"alg\": \"ES256\",\r\n               \"kid\": \"P5UpOv0eMq1wcxLf7WxIg09JdSYGYFDOWkldueaImf0\"\r\n           }\r\n       }\r\n   }",
+    "notes": "In Section 4.4 (CDNI Metadata Interface), BOTH JSON payload examples for \"MI.UriSigning\" omit the mandatory comma (\",\") value-separator between the \"generic-metadata-type\" member and the \"generic-metadata-value\" member.\r\n\r\nPer RFC 8259 Section 4 (Objects), object members MUST be separated by a comma (value-separator %x2C). Both published examples fail strict RFC 8259 JSON parsing (JSONDecodeError: Expecting ',' delimiter). Adding the missing trailing comma after `\"generic-metadata-type\": \"MI.UriSigning\"` in both examples makes both payloads valid RFC 8259 JSON.",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:07:54"
+  }
+]

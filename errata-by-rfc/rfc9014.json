@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "RFC Editor",
     "update_date": "2025-12-03 15:37:12"
+  },
+  {
+    "errata_id": "9359",
+    "doc-id": "RFC9014",
+    "errata_status_code": "Verified",
+    "errata_type_code": "Technical",
+    "section": "4.4.1",
+    "orig_text": "Ethernet A-D routes per ES and EVI for the I-ESI(s). The A-D per-EVI routes sent to the WAN and the DC will have consistent Ethernet-Tag values.",
+    "correct_text": "Ethernet A-D routes per ES and EVI for the I-ESI(s). If the A-D per-EVI routes are sent to the WAN and the DC, then they MUST have consistent Ethernet-Tag values.",
+    "notes": "Ethernet A-D per EVI as per RFC7432 and draft-ietf-bess-rfc7432bis-14.txt is optional. Thus the above clarificaiton is needed to be consistent with that optionality. Furthermore, 7432bis clarifies that: \"Support of this route is OPTIONAL.  However, this route is MANDATORY when sending the L2-Attr Extended Community and its per-ESI-and-EVI attributes used in Aliasing and Backup path computations above.\" What this means is that if a PE is sending L2-Attr, then it must send it with Ethernet A-D per EVI route. However, if a PE doesn't support L2-Attr, then the transmission of Ethernet A-D per EVI is OPTIONAL as it has always been!",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Ali Sajassi",
+    "verifier_id": "",
+    "verifier_name": "Gunter Van de Velde",
+    "update_date": "2026-12-02 12:21:43"
   }
 ]

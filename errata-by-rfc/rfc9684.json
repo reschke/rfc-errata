@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9347",
+    "doc-id": "RFC9684",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "2.1.1.6",
+    "orig_text": "leaf tpm20-hash-algo {\r\n               type identityref {\r\n                 base taa:hash;\r\n               }\r\n               must '/tpm:rats-support-structures'\r\n                  + '/tpm:attester-supported-algos'\r\n                  + '/tpm:tpm20-hash' {\r\n                 error-message \"This platform does not support \"\r\n                             + \"tpm20-hash-algo\";\r\n               }\r\n               description\r\n                 \"The hash scheme actively being used to hash\r\n                  one or more TPM2.0 PCRs.\";\r\n             }",
+    "correct_text": "leaf tpm20-hash-algo {\r\n               type identityref {\r\n                 base taa:hash;\r\n               }\r\n               must '. = /tpm:rats-support-structures'\r\n                  + '/tpm:attester-supported-algos'\r\n                  + '/tpm:tpm20-hash' {\r\n                 error-message \"This platform does not support \"\r\n                             + \"tpm20-hash-algo\";\r\n               }\r\n               description\r\n                 \"The hash scheme actively being used to hash\r\n                  one or more TPM2.0 PCRs.\";\r\n             }",
+    "notes": "In module ietf-tpm-remote-attestation@2024-12-05 (Section 2.1.1.6), leaf \"tpm20-hash-algo\" inside list \"tpm20-pcr-bank\" omits \". = \" at the start of its XPath \"must\" expression, leaving only the bare absolute node-set path:\r\n\r\n  must '/tpm:rats-support-structures/tpm:attester-supported-algos/tpm:tpm20-hash'\r\n\r\nCompare grouping \"tpm20-hash-algo\" earlier in the exact same module (Section 2.1.1.6), which correctly writes:\r\n\r\n  must '. = /tpm:rats-support-structures/tpm:attester-supported-algos/tpm:tpm20-hash'\r\n\r\nPer RFC 7950 Section 7.5.3 and XPath 1.0 Section 4.3, a bare node-set converts to boolean true whenever the node-set is non-empty, regardless of the value of the context node \".\". Consequently, whenever an attester advertises at least one supported hash algorithm in attester-supported-algos/tpm20-hash (for example, only taa:TPM_ALG_SHA256), the published \"must\" statement evaluates to true for ANY unsupported value of tpm20-hash-algo (such as taa:TPM_ALG_SHA1) and never triggers its error-message (\"This platform does not support tpm20-hash-algo\").\r\n\r\nRestoring \". = \" matches grouping \"tpm20-hash-algo\" and grouping \"tpm12-hash-algo\" in the same module, passes pyang --ietf --strict with zero errors/warnings, and ensures standards-compliant XPath 1.0 / YANG 1.1 validators (verified with elementpath and yangson) reject unsupported TPM 2.0 hash algorithms with the intended error-message while accepting supported ones.\r\n\r\n(Secondary RFC 7950 Section 10.4.1 note: the four leaf-lists in container \"attester-supported-algos\" and the two RPC \"certificate-name\" must statements in the same module also compare identityref \"tpm:firmware-version\" using string equality \"='taa:tpm12'\" / \"='taa:tpm20'\" instead of derived-from-or-self(), which fails under JSON/RFC 7951 encoding and XML instances using a different prefix; compare list \"tpm20-pcr-bank\" in the same module, which properly uses derived-from-or-self(../firmware-version, 'taa:tpm20').)",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:05:04"
+  }
+]

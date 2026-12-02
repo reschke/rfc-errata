@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9370",
+    "doc-id": "RFC5901",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "Appendix A",
+    "orig_text": "<xs:schema attributeFormDefault=\"unqualified\"\r\n           elementFormDefault=\"qualified\"\r\n           targetNamespace=\"urn:ietf:params:xml:ns:iodef-phish-1.0\"\r\n           xmlns=\"urn:ietf:params:xml:ns:iodef-1.0\"\r\n           xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n           xmlns:phish=\"urn:ietf:params:xml:ns:iodef-phish-1.0\"\r\n           xmlns:iodef=\"urn:ietf:params:xml:ns:iodef-1.0\"\r\n           xmlns:ds=\"http://www.w3.org/2000/09/xmldsig#\">\r\n  <xs:import namespace=\"http://www.w3.org/2000/09/xmldsig#\"\r\n     schemaLocation=\r\n\"http://www.w3.org/TR/2002/REC-xmldsig-core-20020212\r\n            /xmldsig-core-schema.xsd\"/>",
+    "correct_text": "<xs:schema attributeFormDefault=\"unqualified\"\r\n           elementFormDefault=\"qualified\"\r\n           targetNamespace=\"urn:ietf:params:xml:ns:iodef-phish-1.0\"\r\n           xmlns=\"urn:ietf:params:xml:ns:iodef-1.0\"\r\n           xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n           xmlns:phish=\"urn:ietf:params:xml:ns:iodef-phish-1.0\"\r\n           xmlns:iodef=\"urn:ietf:params:xml:ns:iodef-1.0\"\r\n           xmlns:ds=\"http://www.w3.org/2000/09/xmldsig#\">\r\n  <xs:import namespace=\"urn:ietf:params:xml:ns:iodef-1.0\"/>\r\n  <xs:import namespace=\"http://www.w3.org/2000/09/xmldsig#\"\r\n     schemaLocation=\r\n\"http://www.w3.org/TR/2002/REC-xmldsig-core-20020212\r\n            /xmldsig-core-schema.xsd\"/>",
+    "notes": "The normative XML Schema in Appendix A declares targetNamespace=\"urn:ietf:params:xml:ns:iodef-phish-1.0\" and namespace prefix xmlns:iodef=\"urn:ietf:params:xml:ns:iodef-1.0\", and references foreign components in that namespace throughout the schema (including iodef:MLStringType, iodef:System, iodef:Node, iodef:Address, iodef:Contact, iodef:Assessment, and others defined in RFC 5070). However, the schema only imports http://www.w3.org/2000/09/xmldsig# and omits <xs:import namespace=\"urn:ietf:params:xml:ns:iodef-1.0\"/>.\r\n\r\nPer W3C XML Schema Part 1 (XSD 1.0) Section 4.2.3 (Schema Representation Constraint: QName resolution (Schema Document), clause 4), a schema document cannot reference components in a namespace other than its targetNamespace or the XML Schema namespace unless that namespace is explicitly imported with an <xs:import> element. Consequently, any conformant XSD validator (e.g., libxml2/lxml XMLSchema) rejects the Appendix A schema during compilation with: \"References from this schema to components in the namespace 'urn:ietf:params:xml:ns:iodef-1.0' are not allowed, since not indicated by an import statement.\" Adding <xs:import namespace=\"urn:ietf:params:xml:ns:iodef-1.0\"/> allows the schema to compile and validate conformant PhraudReport instances.",
+    "submit_date": "2026-11-27",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:18:19"
+  }
+]

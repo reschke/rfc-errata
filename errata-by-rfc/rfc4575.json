@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9379",
+    "doc-id": "RFC4575",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "9.3",
+    "orig_text": "<head>\r\n     <meta http-equiv=\"content-type\"\r\n        content=\"text/html;charset=iso-8859-1\"/>\r\n     <title>Conference Information Namespace</title>\r\n\r\n   </head\r\n   <body>",
+    "correct_text": "<head>\r\n     <meta http-equiv=\"content-type\"\r\n        content=\"text/html;charset=iso-8859-1\"/>\r\n     <title>Conference Information Namespace</title>\r\n\r\n   </head>\r\n   <body>",
+    "notes": "In Section 9.3 (\"URN Sub-Namespace Registration for urn:ietf:params:xml:ns:conference-info\"), the XML/XHTML registration document enclosed between BEGIN and END omits the closing \">\" delimiter on the </head> end-tag, printing \"</head\" immediately before \"<body>\".\r\n\r\nPer RFC 3688 Section 3.1 and W3C XML 1.0 Section 3.1 (production [42]: ETag ::= '</' Name S? '>'), the missing \">\" violates XML 1.0 well-formedness. Every conformant XML parser rejects the Section 9.3 registration document with a fatal syntax error (e.g., libxml2: \"expected '>'\"; Python Expat: \"not well-formed (invalid token)\"). Adding the missing \">\" restores well-formed XHTML Basic 1.0 matching the declared DOCTYPE and RFC 3688 registration template.",
+    "submit_date": "2026-11-27",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:22:09"
+  }
+]

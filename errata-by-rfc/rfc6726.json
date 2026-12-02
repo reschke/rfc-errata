@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Martin Stiemerling",
     "update_date": "2019-09-10 16:09:03"
+  },
+  {
+    "errata_id": "9366",
+    "doc-id": "RFC6726",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "Appendix B",
+    "orig_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n   <FDT-Instance xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\r\n     xsi:schemaLocation=\"urn:ietf:params:xml:ns:fdt\r\n                         ietf-flute-fdt.xsd\"\r\n     Expires=\"2890842807\">",
+    "correct_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n   <FDT-Instance xmlns=\"urn:ietf:params:xml:ns:fdt\"\r\n     xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\r\n     xsi:schemaLocation=\"urn:ietf:params:xml:ns:fdt\r\n                         ietf-flute-fdt.xsd\"\r\n     Expires=\"2890842807\">",
+    "notes": "The FDT Instance example in Appendix B supplies xsi:schemaLocation for targetNamespace \"urn:ietf:params:xml:ns:fdt\" (defined in Section 3.4.2), but omits the default namespace declaration xmlns=\"urn:ietf:params:xml:ns:fdt\" on the <FDT-Instance> root element.\r\n\r\nAs written, <FDT-Instance> and its <File> children are in no namespace, so validating the Appendix B example against RFC 6726's own normative XML Schema in Section 3.4.2 fails with SCHEMAV_CVC_ELT_1 (\"Element 'FDT-Instance': No matching global declaration available for the validation root.\"). Adding xmlns=\"urn:ietf:params:xml:ns:fdt\" makes the Appendix B document validate cleanly against the Section 3.4.2 schema.",
+    "submit_date": "2026-11-27",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:14:35"
   }
 ]

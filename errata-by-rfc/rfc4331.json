@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9378",
+    "doc-id": "RFC4331",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "6",
+    "orig_text": "HTTP/1.1 507 Insufficient Storage\r\n      Content-Length: xxx\r\n      Content-Type: text/xml\r\n\r\n      <?xml version=\"1.0\">\r\n      <error xmlns=\"DAV:\">\r\n        <quota-not-exceeded/>\r\n      </error>",
+    "correct_text": "HTTP/1.1 507 Insufficient Storage\r\n      Content-Length: xxx\r\n      Content-Type: text/xml\r\n\r\n      <?xml version=\"1.0\"?>\r\n      <error xmlns=\"DAV:\">\r\n        <quota-not-exceeded/>\r\n      </error>",
+    "notes": "In Section 6 (\"Error Reporting\"), the example HTTP 507 Insufficient Storage XML error body writes \"<?xml version=\"1.0\">\", omitting the mandatory closing \"?\" delimiter before \">\".\r\n\r\nPer W3C XML 1.0 Section 2.8 (Prolog and Document Type Declaration), production [23] requires:\r\n  XMLDecl ::= '<?xml' VersionInfo EncodingDecl? SDDecl? S? '?>'\r\n\r\nBecause the XML declaration lacks \"?>\", every conformant XML 1.0 parser rejects the Section 6 error response payload with a fatal syntax error (e.g., libxml2: \"Blank needed here\"; Python Expat: \"unclosed token\"). By contrast, both XML examples in Section 5 of the same RFC properly terminate their XML declarations with \"?>\" (page 5: '<?xml version=\"1.0\" ?>' and '<?xml version=\"1.0\" encoding=\"utf-8\" ?>'). Restoring \"?>\" yields a valid WebDAV/DeltaV precondition error document.",
+    "submit_date": "2026-11-27",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:20:57"
+  }
+]

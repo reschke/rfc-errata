@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9350",
+    "doc-id": "RFC8873",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "4.1",
+    "orig_text": "transport  /= \"dc\"\r\n       ; Add \"dc\" to existing transports per Section 9 of [RFC4975]",
+    "correct_text": "transport  =/ \"dc\"\r\n       ; Add \"dc\" to existing transports per Section 9 of [RFC4975]",
+    "notes": "In Section 4.1, the ABNF rule extending the RFC 4975 MSRP URI \"transport\" rule uses \"/=\" instead of \"=/\".\r\n\r\nPer RFC 5234 Section 3.3 (Incremental Alternatives) and Section 4 (defined-as = *c-wsp (\"=\" / \"=/\") *c-wsp), the ABNF operator for adding incremental alternatives to an existing rule is \"=/\", not \"/=\" (\"/=\" is a CDDL operator, not valid ABNF). Feeding the published rule to a standards-compliant RFC 5234 ABNF parser (verified with Python abnf) fails with a syntax error. Changing \"/=\" to \"=/\" yields valid RFC 5234 ABNF that extends RFC 4975 \"transport\" to accept \"dc\" alongside \"tcp\".",
+    "submit_date": "2026-11-26",
+    "submitter_name": "Yan Chen",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:06:55"
+  }
+]

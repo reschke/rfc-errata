@@ -28,5 +28,20 @@
     "verifier_id": "",
     "verifier_name": "Madison Church",
     "update_date": "2026-10-05 14:46:26"
+  },
+  {
+    "errata_id": "9387",
+    "doc-id": "RFC10050",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.1, Figure 1",
+    "orig_text": "profile-name = lalpha *( [\"-\"] lalpha / DIGIT )",
+    "correct_text": "profile-name = lalpha *( lalpha / DIGIT ) *( \"-\" 1*( lalpha / DIGIT ) ) ; 1 to 255 characters in size",
+    "notes": "This is a replacement for errata 9201. The original errata correctly highlighted an issue with the original ABNF:\r\n\r\nIn ABNF, concatenation binds tighter than  / , so the repeated element groups as  ([\"-\"] lalpha) / DIGIT . The optional hyphen attaches only to the letter branch, not to the digit branch.  However the preceding prose implies that a hyphen before a digit should be allowed:\r\n\r\n    \"The name MUST only contain ASCII lowercase alphabetic and numeric characters, optionally separated by hyphens.\"\r\n\r\nIn contrast to the proposed corrected text in errata 9201, the proposed text in the current errata more closely matches the prose description of valid profile names.",
+    "submit_date": "2026-12-01",
+    "submitter_name": "Robert Stepanek",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-01 16:28:34"
   }
 ]
