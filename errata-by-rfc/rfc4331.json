@@ -2,7 +2,7 @@
   {
     "errata_id": "9378",
     "doc-id": "RFC4331",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "HTTP/1.1 507 Insufficient Storage\r\n      Content-Length: xxx\r\n      Content-Type: text/xml\r\n\r\n      <?xml version=\"1.0\">\r\n      <error xmlns=\"DAV:\">\r\n        <quota-not-exceeded/>\r\n      </error>",
@@ -11,7 +11,7 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:20:57"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:48:38"
   }
 ]

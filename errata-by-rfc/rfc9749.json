@@ -2,7 +2,7 @@
   {
     "errata_id": "9055",
     "doc-id": "RFC9749",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5",
     "orig_text": "When destroying push subscriptions that include the data type PushSubscription, \r\nthe server MAY issue one final StateChange push notification using the old URL and \r\napplication server key to notify the client of changes to the PushSubscription data type. \r\nThis prompts the client to make a PushSubscription/changes method call. The response \r\nto this call will contain an updated sessionState, which refers to a session object that \r\ncontains the new VAPID key.",
@@ -11,7 +11,7 @@
     "submit_date": "2026-07-31",
     "submitter_name": "Neil Jenkins",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-08-03 16:40:08"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:53:08"
   }
 ]

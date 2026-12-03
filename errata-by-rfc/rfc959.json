@@ -242,17 +242,17 @@
   {
     "errata_id": "8726",
     "doc-id": "RFC959",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix II",
-    "orig_text": "         CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         521-\"/usr/dm/pathname\" directory already exists;\r\n         521 taking no action.\r\n",
-    "correct_text": "         CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         553-Requested action not taken.\r\n         553 Name already exists.",
+    "orig_text": "CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         521-\"/usr/dm/pathname\" directory already exists;\r\n         521 taking no action.",
+    "correct_text": "CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         553-Requested action not taken.\r\n         553 Name already exists.",
     "notes": "There is no reply code \"521\".  Per the tables of permitted result codes, this should have been some variation on \"553 File name not allowed.\"",
     "submit_date": "2026-01-31",
     "submitter_name": "Gordon Steemson",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:16:20"
   },
   {
     "errata_id": "9232",

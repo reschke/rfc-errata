@@ -17,7 +17,7 @@
   {
     "errata_id": "9362",
     "doc-id": "RFC7463",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "<xs:element name=\"joined-dialog\" minOccurs=\"0\"\r\n                                            maxOccurs=\"unbounded\">\r\n           <xs:complexType>\r\n               <xs:attribute name=\"call-id\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"local-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"remote-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n           </xs:complexType>\r\n      </xs:element>\r\n\r\n      <xs:element name=\"replaced-dialog\" minOccurs=\"0\"\r\n                                             maxOccurs=\"unbounded\">\r\n           <xs:complexType>\r\n               <xs:attribute name=\"call-id\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"local-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"remote-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n           </xs:complexType>\r\n       </xs:element>\r\n\r\n       <xs:element name=\"appearance\" minOccurs=\"0\" maxOccurs=\"1\">\r\n           <xs:simpleType type=\"xs:integer\">\r\n           </xs:simpleType>\r\n       </xs:element>\r\n\r\n       <xs:element name=\"exclusive\" minOccurs=\"0\" maxOccurs=\"1\">\r\n           <xs:simpleType type=\"xs:boolean\">\r\n           </xs:simpleType>\r\n       </xs:element>",
@@ -26,7 +26,7 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:12:45"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:58:11"
   }
 ]

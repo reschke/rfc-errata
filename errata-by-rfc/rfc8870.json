@@ -2,7 +2,7 @@
   {
     "errata_id": "9304",
     "doc-id": "RFC8870",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "The presence of the SSRC in the EKTPlaintext ensures that an attacker\r\n   cannot substitute an EKTCiphertext from one SRTP stream into another\r\n   SRTP stream.  This mitigates the impact of cut-and-paste attacks that\r\n   arise due to the lack of a cryptographic binding between the EKT Tag\r\n   and the rest of the SRTP packet.  SRTP tags can only be cut-and-\r\n   pasted within the stream of packets sent by a given RTP endpoint; an\r\n   attacker cannot \"cross the streams\" and use an EKT Tag from one SSRC\r\n   to reset the key for another SSRC.  The Epoch field in the\r\n   FullEKTField also prevents an attacker from rolling back to a\r\n   previous key.",
@@ -11,7 +11,7 @@
     "submit_date": "2026-11-12",
     "submitter_name": "Mario Marku",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-16 18:38:48"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:57:21"
   }
 ]

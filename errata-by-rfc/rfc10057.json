@@ -2,7 +2,7 @@
   {
     "errata_id": "9336",
     "doc-id": "RFC10057",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5.4",
     "orig_text": "leaf co-routed {\r\n         when \"/te:te/te:tunnels/te:tunnel/te:bidirectional = 'true'\" {\r\n           description\r\n             \"Applicable to bidirectional tunnels only.\";\r\n         }\r\n         type boolean;\r\n         default \"false\";\r\n         description\r\n           \"When set to true, indicates whether the reverse path must\r\n            be co-routed with the primary.\";\r\n       }",
@@ -11,7 +11,7 @@
     "submit_date": "2026-11-25",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-26 00:56:55"
+    "verifier_name": "Jim Guichard",
+    "update_date": "2026-12-03 12:56:00"
   }
 ]

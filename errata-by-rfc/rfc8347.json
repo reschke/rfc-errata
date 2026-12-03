@@ -2,7 +2,7 @@
   {
     "errata_id": "9355",
     "doc-id": "RFC8347",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "(1) Configuration instance data (page 41):\r\n                   \"virtual-ipv6-addresses\": {\r\n                     \"virtual-ipv6-address\": [\r\n                       \"ipv6-address\": \"fe80::1\"\r\n                     ]\r\n                   }\r\n\r\n(2) Operational state data (pages 42-43):\r\n               {\r\n                 \"ip\": \"fe80::11\",\r\n                 \"prefix-length\": 64,\r\n                 \"origin\": \"static\",\r\n                 \"status\": \"preferred\"\r\n               }\r\n             ]\r\n             \"ietf-vrrp:vrrp\": {\r\n...\r\n                   \"preempt\": {\r\n                     \"enabled\": true,\r\n                     \"hold-time\": 0\r\n                   }\r\n                   \"priority\": 200,\r\n                   \"accept-mode\": false,\r\n                   \"advertise-interval-centi-sec\": 50,\r\n                   \"virtual-ipv6-addresses\": {\r\n                     \"virtual-ipv6-address\": [\r\n                       \"ipv6-address\": \"fe80::1\"\r\n                     ]\r\n                   },\r\n...\r\n                   \"statistics\": {\r\n                     \"discontinuity-datetime\":\r\n                       \"2016-10-24T17:11:27+02:00\",\r\n                     \"master-transitions\": 2,\r\n                     \"advertisement-rcvd\": 20,\r\n                     \"advertisement-sent\": 12,\r\n                     \"interval-errors\": 0,\r\n                     \"priority-zero-pkts-rcvd\": 0,\r\n                     \"priority-zero-pkts-sent\": 0,\r\n                     \"invalid-type-pkts-rcvd\": 0,\r\n                     \"address-list-errors\": 0,\r\n                     \"packet-length-errors\": 1\r\n                   }\r\n\r\n(3) Global VRRP operational state data (page 44):\r\n       \"statistics\": {\r\n         \"discontinuity-datetime\": \"2016-10-24T17:11:27+02:00\",\r\n         \"checksum-errors\": 2,\r\n         \"version-errors\": 0,\r\n         \"vrid-errors\": 0,\r\n         \"ip-ttl-errors\": 1\r\n       }",
@@ -11,7 +11,7 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:09:37"
+    "verifier_name": "Jim Guichard",
+    "update_date": "2026-12-03 13:02:34"
   }
 ]

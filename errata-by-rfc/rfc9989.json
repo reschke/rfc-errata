@@ -47,7 +47,7 @@
   {
     "errata_id": "9235",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.10.1",
     "orig_text": "In the absence of applicable \"sp\" or \"np\" tags, the \"p\" tag policy is used for subdomains.",
@@ -56,13 +56,13 @@
     "submit_date": "2026-10-24",
     "submitter_name": "Mehedi Hasan and Tasmim Afroj Lamia",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:29:24"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:55:45"
   },
   {
     "errata_id": "9236",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.7 (also 4.10.1)",
     "orig_text": "Section 4.7 (\"p\" tag):\r\n      If this tag\r\n      is not present in an otherwise syntactically valid DMARC Policy\r\n      Record, then the record is treated as if it included \"p=none\" (see\r\n      Section 4.10.1). \r\n\r\nSection 4.10.1:\r\n   If a retrieved DMARC Policy Record does not contain a valid \"p\" tag,\r\n   or contains an \"sp\" or \"np\" tag that is not valid, then:\r\n\r\n   *  If a \"rua\" tag is present and contains at least one syntactically\r\n      valid reporting URI, the Mail Receiver MUST act as if a record\r\n      containing \"p=none\" was retrieved and continue processing.\r\n\r\n   *  Otherwise, the Mail Receiver applies no DMARC processing to this\r\n      message.",
@@ -71,13 +71,13 @@
     "submit_date": "2026-10-24",
     "submitter_name": "Mehedi Hasan and Tasmim Afroj Lamia",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:31:36"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:55:07"
   },
   {
     "errata_id": "9237",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.8 (also 4.10.1)",
     "orig_text": "Section 4.8:\r\n   Syntax errors in the\r\n   remainder of the record MUST be discarded in favor of default values\r\n   (if any) or ignored outright.\r\n\r\nSection 4.10.1:\r\n   If a retrieved DMARC Policy Record does not contain a valid \"p\" tag,\r\n   or contains an \"sp\" or \"np\" tag that is not valid, then:\r\n\r\n   *  If a \"rua\" tag is present and contains at least one syntactically\r\n      valid reporting URI, the Mail Receiver MUST act as if a record\r\n      containing \"p=none\" was retrieved and continue processing.\r\n\r\n   *  Otherwise, the Mail Receiver applies no DMARC processing to this\r\n      message.",
@@ -86,13 +86,13 @@
     "submit_date": "2026-10-24",
     "submitter_name": "Mehedi Hasan and Tasmim Afroj Lamia",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:33:47"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:54:40"
   },
   {
     "errata_id": "9262",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "Appendix B.2.5",
     "orig_text": "\"mailto:tld-test@thirdparty.example.net; \"\r\n\"mailto:tld-test@thirdparty.example.net\" )",
@@ -101,13 +101,13 @@
     "submit_date": "2026-11-01",
     "submitter_name": "Rifat Jumagulov",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-02 22:21:03"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:54:05"
   },
   {
     "errata_id": "9295",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "11.8",
     "orig_text": "An attacker is able to send mail with the Author Domain of \"evil.example.com\" and an Authenticated Identifier of \"mail.example.com\".",
@@ -116,7 +116,7 @@
     "submit_date": "2026-11-07",
     "submitter_name": "Roman Donchenko",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-09 17:39:58"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:53:24"
   }
 ]

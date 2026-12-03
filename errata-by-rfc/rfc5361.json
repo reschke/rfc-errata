@@ -2,7 +2,7 @@
   {
     "errata_id": "9371",
     "doc-id": "RFC5361",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5",
     "orig_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n      <xs:schema\r\n        targetNamespace=\"urn:ietf:params:xml:ns:consent-rules\"\r\n        xmlns:cr=\"urn:ietf:params:xml:ns:consent-rules\"\r\n        xmlns:cp=\"urn:ietf:params:xml:ns:common-policy\"\r\n        xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n        elementFormDefault=\"qualified\"\r\n        attributeFormDefault=\"unqualified\">\r\n\r\n        <!-- Conditions -->\r\n        <xs:element name=\"recipient\" type=\"cp:identityType\"/>\r\n        <xs:element name=\"target\" type=\"cp:identityType\"/>\r\n\r\n       <!-- Actions -->\r\n       <xs:simpleType name=\"trans-values\">\r\n          <xs:restriction base=\"xs:string\">\r\n            <xs:enumeration value=\"deny\"/>\r\n            <xs:enumeration value=\"grant\"/>\r\n          </xs:restriction>\r\n        </xs:simpleType>\r\n\r\n        <xs:element name=\"trans-handling\">\r\n          <xs:complexType>\r\n            <xs:simpleContent>\r\n              <xs:extension base=\"trans-values\">\r\n                <xs:attribute name=\"perm-uri\" type=\"xs:anyURI\"\r\n                              use=\"required\"/>\r\n              </xs:extension>\r\n            </xs:simpleContent>\r\n          </xs:complexType>\r\n        </xs:element>\r\n\r\n      </xs:schema>",
@@ -11,7 +11,7 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:18:37"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:55:11"
   }
 ]

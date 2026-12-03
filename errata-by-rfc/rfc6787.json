@@ -92,7 +92,7 @@
   {
     "errata_id": "9369",
     "doc-id": "RFC6787",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "14.2.1",
     "orig_text": "<?xml version=\"1.0\"?>\r\n   <result xmlns=\"urn:ietf:params:xml:ns:mrcpv2\"\r\n           xmlns:ex=\"http://www.example.com/example\"\r\n           grammar=\"http://www.example.com/flight\">\r\n     <interpretation confidence=\"0.6\">\r\n        <instance>\r\n           <ex:airline>\r\n              <ex:to_city>Pittsburgh</ex:to_city>\r\n           <ex:airline>\r\n        <instance>\r\n        <input mode=\"speech\">\r\n           I want to go to Pittsburgh\r\n        </input>\r\n     </interpretation>\r\n     <interpretation confidence=\"0.4\"\r\n        <instance>\r\n           <ex:airline>\r\n              <ex:to_city>Stockholm</ex:to_city>\r\n           </ex:airline>\r\n        </instance>\r\n        <input>I want to go to Stockholm</input>\r\n     </interpretation>\r\n   </result>",
@@ -101,7 +101,7 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:17:33"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:56:19"
   }
 ]

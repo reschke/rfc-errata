@@ -108512,7 +108512,7 @@
   {
     "errata_id": "8263",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.2.1.1. Figure 20",
     "orig_text": "{\r\n     \"@type\": \"Card\",\r\n     \"language\": \"zh-Hant\",\r\n     \"name\": {\r\n       \"components\": [\r\n         { \"kind\": \"surname\", \"value\": \"孫\" },\r\n         { \"kind\": \"given\", \"value\": \"中山\" },\r\n         { \"kind\": \"given2\", \"value\": \"文\" },\r\n         { \"kind\": \"given2\", \"value\": \"逸仙\" }\r\n       ]\r\n     },\r\n     \"localizations\": {\r\n       \"yue\": {\r\n         \"name/phoneticSystem\": \"jyut\",\r\n         \"name/phoneticScript\": \"Latn\",\r\n         \"name/components/0/phonetic\": \"syun1\",\r\n         \"name/components/1/phonetic\": \"zung1saan1\",\r\n         \"name/components/2/phonetic\": \"man4\",\r\n         \"name/components/3/phonetic\": \"jat6sin1\"\r\n       }\r\n     }\r\n   }",
@@ -108521,28 +108521,28 @@
     "submit_date": "2025-01-27",
     "submitter_name": "n4n5",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2025-01-27 21:06:20"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:38:54"
   },
   {
     "errata_id": "8264",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.7.1. Figure 39",
     "orig_text": "{\r\n    \"name\": {\r\n        \"components\": [\r\n            { \"kind\": \"title\", \"value\": \"Mr.\" },\r\n            { \"kind\": \"given\", \"value\": \"Ivan\" },\r\n            { \"kind\": \"given2\", \"value\": \"Petrovich\" },\r\n            { \"kind\": \"surname\", \"value\": \"Vasiliev\" }\r\n        ]\r\n    },\r\n    \"localizations\": {\r\n        \"uk-Cyrl\": {\r\n            \"name\": {\r\n                \"components\": [\r\n                    { \"kind\": \"title\", \"value\": \"г-н\" },\r\n                    { \"kind\": \"given\", \"value\": \"Иван\" },\r\n                    { \"kind\": \"given2\", \"value\": \"Петрович\" },\r\n                    { \"kind\": \"surname\", \"value\": \"Васильев\" }\r\n                ]\r\n            }\r\n        }\r\n    }\r\n}",
-    "correct_text": "\"name\": {\r\n    \"components\": [\r\n        { \"kind\": \"title\", \"value\": \"Mr.\" },\r\n        { \"kind\": \"given\", \"value\": \"Ivan\" },\r\n        { \"kind\": \"given2\", \"value\": \"Petrovich\" },\r\n        { \"kind\": \"surname\", \"value\": \"Vasiliev\" }\r\n    ]\r\n},\r\n\"localizations\": {\r\n    \"uk-Cyrl\": {\r\n        \"name\": {\r\n            \"components\": [\r\n                { \"kind\": \"title\", \"value\": \"г-н\" },\r\n                { \"kind\": \"given\", \"value\": \"Иван\" },\r\n                { \"kind\": \"given2\", \"value\": \"Петрович\" },\r\n                { \"kind\": \"surname\", \"value\": \"Васильев\" }\r\n            ]\r\n        }\r\n    }\r\n}\r\n",
+    "correct_text": "\"name\": {\r\n    \"components\": [\r\n        { \"kind\": \"title\", \"value\": \"Mr.\" },\r\n        { \"kind\": \"given\", \"value\": \"Ivan\" },\r\n        { \"kind\": \"given2\", \"value\": \"Petrovich\" },\r\n        { \"kind\": \"surname\", \"value\": \"Vasiliev\" }\r\n    ]\r\n},\r\n\"localizations\": {\r\n    \"uk-Cyrl\": {\r\n        \"name\": {\r\n            \"components\": [\r\n                { \"kind\": \"title\", \"value\": \"г-н\" },\r\n                { \"kind\": \"given\", \"value\": \"Иван\" },\r\n                { \"kind\": \"given2\", \"value\": \"Петрович\" },\r\n                { \"kind\": \"surname\", \"value\": \"Васильев\" }\r\n            ]\r\n        }\r\n    }\r\n}",
     "notes": "This errata is just for consistency\r\n\r\nAll others figures are not using open and end brackets, for example figure 24, 40, etc...\r\n\r\nTechnically if bracket are used, that could means we are in a closed struct, so in a card and the card is not valid as the RFC spec\r\n\r\nBy just remove first and last bracket, the figure is cleaner",
     "submit_date": "2025-01-27",
     "submitter_name": "n4n5",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2025-01-27 21:09:22"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:39:09"
   },
   {
     "errata_id": "8265",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.2.1.1. Figure 18",
     "orig_text": "\"full\": \"Mr. John Q. Public, Esq.\"",
@@ -108551,13 +108551,13 @@
     "submit_date": "2025-01-27",
     "submitter_name": "n4n5",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2025-01-27 21:10:47"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:39:35"
   },
   {
     "errata_id": "8266",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.6.2. Figure 36",
     "orig_text": "\"directories\": {\r\n     \"dir1\": {\r\n       \"kind\": \"entry\",\r\n       \"uri\": \"https://dir.example.com/addrbook/jdoe/Jean%20Dupont.vcf\"\r\n     },\r\n     \"dir2\": {\r\n       \"kind\": \"directory\",\r\n       \"uri\": \"ldap://ldap.example/o=Example%20Tech,ou=Engineering\",\r\n       \"pref\": 1\r\n     }",
@@ -108566,23 +108566,23 @@
     "submit_date": "2025-01-27",
     "submitter_name": "n4n5",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2025-01-27 21:11:49"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:39:46"
   },
   {
     "errata_id": "8267",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.6.1. cryptoKeys",
     "orig_text": "A CryptoKey object has all properties of the Resource (Section 1.4.4)\r\ndata type, with the following additional definition:\r\n\r\nThe @type property value MUST be \"CryptoKey\", if set.",
-    "correct_text": "A CryptoKey object has all properties of the Resource (Section 1.4.4)\r\ndata type, with the following additional definition:\r\n\r\n- The @type property value MUST be \"CryptoKey\", if set.\r\n\r\n- The kind property is optional. Its enumerated (Section 1.7.5) values\r\n   are:\r\n\r\n  - link\r\n  - embed\r\n",
+    "correct_text": "A CryptoKey object has all properties of the Resource (Section 1.4.4)\r\ndata type, with the following additional definition:\r\n\r\n- The @type property value MUST be \"CryptoKey\", if set.\r\n\r\n- The kind property is optional. Its enumerated (Section 1.7.5) values\r\n   are:\r\n\r\n  - link\r\n  - embed",
     "notes": "I've noticed that CryptoKey is defined as a Resource but the CryptoKey \"kind\" is never defined.\r\n\r\nThe Resource specify that for kind: \"The allowed values are defined in the property definition that makes use of the Resource type. Some property definitions may change this property from being optional to mandatory.\"\r\n\r\n\r\nThe proposed values in the corrected text are only suggestion from the example of the RFC\r\n\r\nAs values of \"kind\" type are registered with IANA we can see that the CryptoKey kind is not present at \r\nhttps://www.iana.org/assignments/jscontact/jscontact.xhtml#jscontact-enum-values\r\n\r\n\r\nIf the CryptoKey kind is missing, I guess iana should also update the enum (email from the RFC: iana@iana.org)",
     "submit_date": "2025-01-28",
     "submitter_name": "n4n5",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:39:55"
   },
   {
     "errata_id": "8268",
@@ -112727,17 +112727,17 @@
   {
     "errata_id": "8555",
     "doc-id": "RFC9555",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "3.3.1",
-    "orig_text": "ADR;JSCOMPS=\"s,\\, ;11;s, ;10;3\":\r\n ;;54321 Oak St;Reston;;;;;;;Oak St;54321;;;;;;\r\n",
-    "correct_text": "ADR;JSCOMPS=\"s,\\, ;10;s, ;11;3\":\r\n ;;54321,Oak St;Reston;;;;;;;54321;Oak St;;;;;;\r\n",
+    "orig_text": "ADR;JSCOMPS=\"s,\\, ;11;s, ;10;3\":\r\n ;;54321 Oak St;Reston;;;;;;;Oak St;54321;;;;;;",
+    "correct_text": "ADR;JSCOMPS=\"s,\\, ;10;s, ;11;3\":\r\n ;;54321,Oak St;Reston;;;;;;;54321;Oak St;;;;;;",
     "notes": "‘number' should be position 10 and ‘name' position 11 according to RFC9554.",
     "submit_date": "2025-08-26",
     "submitter_name": "Mauro De Gennaro",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:42:53"
   },
   {
     "errata_id": "8556",
@@ -114857,17 +114857,17 @@
   {
     "errata_id": "8726",
     "doc-id": "RFC959",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix II",
-    "orig_text": "         CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         521-\"/usr/dm/pathname\" directory already exists;\r\n         521 taking no action.\r\n",
-    "correct_text": "         CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         553-Requested action not taken.\r\n         553 Name already exists.",
+    "orig_text": "CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         521-\"/usr/dm/pathname\" directory already exists;\r\n         521 taking no action.",
+    "correct_text": "CWD /usr/dm\r\n         200 directory changed to /usr/dm\r\n         MKD pathname\r\n         553-Requested action not taken.\r\n         553 Name already exists.",
     "notes": "There is no reply code \"521\".  Per the tables of permitted result codes, this should have been some variation on \"553 File name not allowed.\"",
     "submit_date": "2026-01-31",
     "submitter_name": "Gordon Steemson",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:16:20"
   },
   {
     "errata_id": "8727",
@@ -115427,7 +115427,7 @@
   {
     "errata_id": "8786",
     "doc-id": "RFC9555",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "3.3.1",
     "orig_text": "ADR;JSCOMPS=\"s,\\, ;11;s, ;10;3\":\r\n ;;54321 Oak St;Reston;;;;;;;Oak St;54321;;;;;;",
@@ -115436,8 +115436,8 @@
     "submit_date": "2026-02-26",
     "submitter_name": "Mauro De Gennaro",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-03-02 14:44:50"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:42:31"
   },
   {
     "errata_id": "8787",
@@ -115517,7 +115517,7 @@
   {
     "errata_id": "8793",
     "doc-id": "RFC8498",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "7",
     "orig_text": "P-Served-User: <sip:bob@example.com>; term; regstate=reg",
@@ -115526,8 +115526,8 @@
     "submit_date": "2026-03-02",
     "submitter_name": "Przemysław Ołtarzewski",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:40:00"
   },
   {
     "errata_id": "8794",
@@ -116447,7 +116447,7 @@
   {
     "errata_id": "8866",
     "doc-id": "RFC3952",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "3.2",
     "orig_text": "The way to determine the number of iLBC frames is to count the total number of octets within the RTP packet, and divide the octet count by the number of expected octets per frame (32/50 per frame).",
@@ -116456,8 +116456,8 @@
     "submit_date": "2026-04-03",
     "submitter_name": "John Thacker",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:17:54"
   },
   {
     "errata_id": "8867",
@@ -117197,7 +117197,7 @@
   {
     "errata_id": "8926",
     "doc-id": "RFC4028",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "8.2",
     "orig_text": "If, however, the proxy remembers that\r\n   the UAC did support the session timer, additional processing is\r\n   needed.",
@@ -117206,8 +117206,8 @@
     "submit_date": "2026-05-25",
     "submitter_name": "Tran Minh Duc",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-05-28 16:57:59"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:38:59"
   },
   {
     "errata_id": "8927",
@@ -117422,7 +117422,7 @@
   {
     "errata_id": "8998",
     "doc-id": "RFC6376",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "3.7",
     "orig_text": "data-hash:  is the output from using the hash-alg algorithm, to hash\r\n               the header including the DKIM-Signature header, and the\r\n               body hash.",
@@ -117431,8 +117431,8 @@
     "submit_date": "2026-06-09",
     "submitter_name": "Roman Donchenko",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-06-10 18:18:38"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:49:51"
   },
   {
     "errata_id": "8999",
@@ -118052,7 +118052,7 @@
   {
     "errata_id": "9035",
     "doc-id": "RFC7265",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "param-value = string / param-multi\r\nparam-multi = begin-array\r\n              [ string *(value-separator string) ]\r\n              end-array",
@@ -118061,8 +118061,8 @@
     "submit_date": "2026-07-22",
     "submitter_name": "Hugo Hörnquist",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-07-24 16:12:06"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:25:12"
   },
   {
     "errata_id": "9036",
@@ -118382,7 +118382,7 @@
   {
     "errata_id": "9055",
     "doc-id": "RFC9749",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5",
     "orig_text": "When destroying push subscriptions that include the data type PushSubscription, \r\nthe server MAY issue one final StateChange push notification using the old URL and \r\napplication server key to notify the client of changes to the PushSubscription data type. \r\nThis prompts the client to make a PushSubscription/changes method call. The response \r\nto this call will contain an updated sessionState, which refers to a session object that \r\ncontains the new VAPID key.",
@@ -118391,8 +118391,8 @@
     "submit_date": "2026-07-31",
     "submitter_name": "Neil Jenkins",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-08-03 16:40:08"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:53:08"
   },
   {
     "errata_id": "906",
@@ -118562,7 +118562,7 @@
   {
     "errata_id": "9095",
     "doc-id": "RFC8259",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "11",
     "orig_text": "<iesg@ietf.org>\r\n\r\nNote:  No \"charset\" parameter is defined for this registration.\r\n      Adding one really has no effect on compliant recipients.",
@@ -118571,8 +118571,8 @@
     "submit_date": "2026-08-06",
     "submitter_name": "Bernhard E. Reiter",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-08-10 16:38:45"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:47:08"
   },
   {
     "errata_id": "9096",
@@ -118967,7 +118967,7 @@
   {
     "errata_id": "9148",
     "doc-id": "RFC10006",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "11.3",
     "orig_text": "The capability set document SHOULD be formatted as a JSON file.",
@@ -118976,8 +118976,8 @@
     "submit_date": "2026-08-27",
     "submitter_name": "Paul Aitken",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-08-27 16:42:01"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:15:26"
   },
   {
     "errata_id": "9149",
@@ -119777,7 +119777,7 @@
   {
     "errata_id": "9198",
     "doc-id": "RFC6321",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "type-until = element until {\r\n       type-date |\r\n       type-date-time\r\n   }",
@@ -119786,8 +119786,8 @@
     "submit_date": "2026-09-30",
     "submitter_name": "Nicco Kunzmann",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-02 17:03:46"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:03:11"
   },
   {
     "errata_id": "9199",
@@ -119852,7 +119852,7 @@
   {
     "errata_id": "9201",
     "doc-id": "RFC10050",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "3.1, Figure 1",
     "orig_text": "profile-name = lalpha *( [\"-\"] lalpha / DIGIT )",
@@ -119861,8 +119861,8 @@
     "submit_date": "2026-10-05",
     "submitter_name": "Paul Aitken",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-05 14:37:28"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:43:49"
   },
   {
     "errata_id": "9202",
@@ -120212,7 +120212,7 @@
   {
     "errata_id": "9223",
     "doc-id": "RFC8878",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "3.1.1.1.3",
     "orig_text": "Within private environments, any dictionary ID can be used.  However,\r\n   for frames and dictionaries distributed in public space,\r\n   Dictionary_ID must be attributed carefully.  The following ranges are\r\n   reserved for use only with dictionaries that have been registered\r\n   with IANA (see Section 7.4):\r\n\r\n   low range:  <= 32767\r\n\r\n   high range:  >= (1 << 31)\r\n\r\n   Any other value for Dictionary_ID can be used by private arrangement\r\n   between participants.\r\n\r\n   Any payload presented for decompression that references an\r\n   unregistered reserved dictionary ID results in an error.",
@@ -120221,8 +120221,8 @@
     "submit_date": "2026-10-15",
     "submitter_name": "Wenbin Zhou",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-15 17:18:49"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:04:33"
   },
   {
     "errata_id": "9224",
@@ -120287,7 +120287,7 @@
   {
     "errata_id": "9228",
     "doc-id": "RFC8878",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "3",
     "orig_text": "A compliant decompressor must be able to decompress at least one\r\n   working set of parameters that conforms to the specifications\r\n   presented here.  It may also ignore informative fields, such as the\r\n   checksum.  Whenever it does not support a parameter defined in the\r\n   compressed stream, it must produce an unambiguous error code and\r\n   associated error message explaining which parameter is unsupported.",
@@ -120296,13 +120296,13 @@
     "submit_date": "2026-10-16",
     "submitter_name": "Wenbin Zhou",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-19 19:13:56"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:06:50"
   },
   {
     "errata_id": "9229",
     "doc-id": "RFC8610",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "3.8.6",
     "orig_text": "A variant of the \".ne\" control is the \".default\" control, which\r\n   expresses an additional intent: the value specified by the\r\n   right-hand-side type is intended as a default value for the\r\n   left-hand-side type given, and the implied .ne control is there to\r\n   prevent this value from being sent over the wire.",
@@ -120311,8 +120311,8 @@
     "submit_date": "2026-10-16",
     "submitter_name": "Wenbin Zhou",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-19 19:14:21"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:05:48"
   },
   {
     "errata_id": "923",
@@ -120407,7 +120407,7 @@
   {
     "errata_id": "9235",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.10.1",
     "orig_text": "In the absence of applicable \"sp\" or \"np\" tags, the \"p\" tag policy is used for subdomains.",
@@ -120416,13 +120416,13 @@
     "submit_date": "2026-10-24",
     "submitter_name": "Mehedi Hasan and Tasmim Afroj Lamia",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:29:24"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:55:45"
   },
   {
     "errata_id": "9236",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.7 (also 4.10.1)",
     "orig_text": "Section 4.7 (\"p\" tag):\r\n      If this tag\r\n      is not present in an otherwise syntactically valid DMARC Policy\r\n      Record, then the record is treated as if it included \"p=none\" (see\r\n      Section 4.10.1). \r\n\r\nSection 4.10.1:\r\n   If a retrieved DMARC Policy Record does not contain a valid \"p\" tag,\r\n   or contains an \"sp\" or \"np\" tag that is not valid, then:\r\n\r\n   *  If a \"rua\" tag is present and contains at least one syntactically\r\n      valid reporting URI, the Mail Receiver MUST act as if a record\r\n      containing \"p=none\" was retrieved and continue processing.\r\n\r\n   *  Otherwise, the Mail Receiver applies no DMARC processing to this\r\n      message.",
@@ -120431,13 +120431,13 @@
     "submit_date": "2026-10-24",
     "submitter_name": "Mehedi Hasan and Tasmim Afroj Lamia",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:31:36"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:55:07"
   },
   {
     "errata_id": "9237",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.8 (also 4.10.1)",
     "orig_text": "Section 4.8:\r\n   Syntax errors in the\r\n   remainder of the record MUST be discarded in favor of default values\r\n   (if any) or ignored outright.\r\n\r\nSection 4.10.1:\r\n   If a retrieved DMARC Policy Record does not contain a valid \"p\" tag,\r\n   or contains an \"sp\" or \"np\" tag that is not valid, then:\r\n\r\n   *  If a \"rua\" tag is present and contains at least one syntactically\r\n      valid reporting URI, the Mail Receiver MUST act as if a record\r\n      containing \"p=none\" was retrieved and continue processing.\r\n\r\n   *  Otherwise, the Mail Receiver applies no DMARC processing to this\r\n      message.",
@@ -120446,8 +120446,8 @@
     "submit_date": "2026-10-24",
     "submitter_name": "Mehedi Hasan and Tasmim Afroj Lamia",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:33:47"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:54:40"
   },
   {
     "errata_id": "9238",
@@ -120497,7 +120497,7 @@
   {
     "errata_id": "9240",
     "doc-id": "RFC9051",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "9",
     "orig_text": "msg-att-static  = \"ENVELOPE\" SP envelope /\r\n                  \"INTERNALDATE\" SP date-time /\r\n                  \"RFC822.SIZE\" SP number64 /\r\n                  \"BODY\" [\"STRUCTURE\"] SP body /\r\n                  \"BODY\" section [\"<\" number \">\"] SP nstring /\r\n                  \"BINARY\" section-binary SP (nstring / literal8) /\r\n                  \"BINARY.SIZE\" section-binary SP number /\r\n                  \"UID\" SP uniqueid\r\n                    ; MUST NOT change for a message",
@@ -120506,8 +120506,8 @@
     "submit_date": "2026-10-25",
     "submitter_name": "Simon Ser",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-27 22:42:35"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:07:20"
   },
   {
     "errata_id": "9241",
@@ -120632,7 +120632,7 @@
   {
     "errata_id": "9249",
     "doc-id": "RFC6265",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "4.1.1",
     "orig_text": "cookie-av         = expires-av / max-age-av / domain-av /\r\n                     path-av / secure-av / httponly-av /\r\n                     extension-av",
@@ -120641,8 +120641,8 @@
     "submit_date": "2026-10-28",
     "submitter_name": "Vladimír Gorej",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-10-30 15:50:48"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:01:45"
   },
   {
     "errata_id": "925",
@@ -120752,7 +120752,7 @@
   {
     "errata_id": "9256",
     "doc-id": "RFC9991",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "dkim=pass (512-bit key; secure) header.d=consumer.example",
@@ -120761,13 +120761,13 @@
     "submit_date": "2026-11-01",
     "submitter_name": "Rifat Jumagulov",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-02 22:18:00"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:52:11"
   },
   {
     "errata_id": "9257",
     "doc-id": "RFC9991",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "From: DMARC Filter <DMARC@gen.example>;\r\nMessage-Id: <20220719055748.4AE9D403CC@gen.example>;",
@@ -120776,13 +120776,13 @@
     "submit_date": "2026-11-01",
     "submitter_name": "Rifat Jumagulov",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-02 22:18:47"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:52:34"
   },
   {
     "errata_id": "9258",
     "doc-id": "RFC9991",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "Received: from mail.forwarder.example\r\n  (mail.forwarder.example [IPv6:2001:db8::23ac])\r\n  by mail.gen.example (Postfix) with ESMTP id 5E8B0C159826\r\n  for <x@gen.example>; Sun, 14 Aug 2022 07:58:29 -0700 (PDT)",
@@ -120791,8 +120791,8 @@
     "submit_date": "2026-11-01",
     "submitter_name": "Rifat Jumagulov",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-02 22:19:06"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:53:05"
   },
   {
     "errata_id": "9259",
@@ -120857,7 +120857,7 @@
   {
     "errata_id": "9262",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "Appendix B.2.5",
     "orig_text": "\"mailto:tld-test@thirdparty.example.net; \"\r\n\"mailto:tld-test@thirdparty.example.net\" )",
@@ -120866,8 +120866,8 @@
     "submit_date": "2026-11-01",
     "submitter_name": "Rifat Jumagulov",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-02 22:21:03"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:54:05"
   },
   {
     "errata_id": "9263",
@@ -120917,7 +120917,7 @@
   {
     "errata_id": "9266",
     "doc-id": "RFC8878",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5",
     "orig_text": "Each repeat offset must have a value less than the dictionary size.",
@@ -120926,13 +120926,13 @@
     "submit_date": "2026-11-05",
     "submitter_name": "Wenbin Zhou",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-05 16:34:10"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:57:54"
   },
   {
     "errata_id": "9267",
     "doc-id": "RFC8878",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "3.1.1.3.2.1",
     "orig_text": "Number_of_Sequences is a variable size field using between 1 and 3 bytes.  If the first byte is \"byte0\":\r\n\r\n   *  if (byte0 == 0): there are no sequences.  The sequence section\r\n      stops here.  Decompressed content is defined entirely as\r\n      Literals_Section content.  The FSE tables used in Repeat_Mode are\r\n      not updated.\r\n\r\n   *  if (byte0 < 128): Number_of_Sequences = byte0.  Uses 1 byte.\r\n\r\n   *  if (byte0 < 255): Number_of_Sequences = ((byte0 - 128) << 8) +\r\n      byte1.  Uses 2 bytes.\r\n\r\n   *  if (byte0 == 255): Number_of_Sequences = byte1 + (byte2 << 8) +\r\n      0x7F00.  Uses 3 bytes.",
@@ -120941,13 +120941,13 @@
     "submit_date": "2026-11-05",
     "submitter_name": "Wenbin Zhou",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-05 16:35:43"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 23:00:15"
   },
   {
     "errata_id": "9268",
     "doc-id": "RFC8620",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "7.2.2",
     "orig_text": "When a PushSubscription is created, the server MUST immediately push\r\na *PushVerification* object to the URL.  It has the following\r\nproperties:\r\n\r\no  @type: \"String\"\r\n\r\n   This MUST be the string \"PushVerification\".\r\n\r\no  pushSubscriptionId: \"String\"\r\n\r\n   The id of the push subscription that was created.\r\n\r\no  verificationCode: \"String\"\r\n\r\n   The verification code to add to the push subscription.  This MUST\r\n   contain sufficient entropy to avoid the client being able to guess\r\n   the code via brute force.",
@@ -120956,8 +120956,8 @@
     "submit_date": "2026-11-03",
     "submitter_name": "Matt Diephouse",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-05 16:38:35"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:51:53"
   },
   {
     "errata_id": "9269",
@@ -121397,7 +121397,7 @@
   {
     "errata_id": "9295",
     "doc-id": "RFC9989",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "11.8",
     "orig_text": "An attacker is able to send mail with the Author Domain of \"evil.example.com\" and an Authenticated Identifier of \"mail.example.com\".",
@@ -121406,8 +121406,8 @@
     "submit_date": "2026-11-07",
     "submitter_name": "Roman Donchenko",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-09 17:39:58"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:53:24"
   },
   {
     "errata_id": "9296",
@@ -121562,7 +121562,7 @@
   {
     "errata_id": "9304",
     "doc-id": "RFC8870",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "The presence of the SSRC in the EKTPlaintext ensures that an attacker\r\n   cannot substitute an EKTCiphertext from one SRTP stream into another\r\n   SRTP stream.  This mitigates the impact of cut-and-paste attacks that\r\n   arise due to the lack of a cryptographic binding between the EKT Tag\r\n   and the rest of the SRTP packet.  SRTP tags can only be cut-and-\r\n   pasted within the stream of packets sent by a given RTP endpoint; an\r\n   attacker cannot \"cross the streams\" and use an EKT Tag from one SSRC\r\n   to reset the key for another SSRC.  The Epoch field in the\r\n   FullEKTField also prevents an attacker from rolling back to a\r\n   previous key.",
@@ -121571,8 +121571,8 @@
     "submit_date": "2026-11-12",
     "submitter_name": "Mario Marku",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-16 18:38:48"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:57:21"
   },
   {
     "errata_id": "9305",
@@ -121787,17 +121787,17 @@
   {
     "errata_id": "9318",
     "doc-id": "RFC9161",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "3.3",
     "orig_text": "For an NA message in response to an address resolution NS or DAD NS, the PE MUST use IP1 as the IP SA and Target Address. M1 MUST be used as the Target Link Local Address (TLLA).",
     "correct_text": "For an NA message in response to an address resolution NS or DAD NS, the PE MUST use IP1 as the IP SA and Target Address. MAC1 MUST be used as the Target Link Local Address (TLLA).",
-    "notes": "The symbolic identifier MAC1 is used inconsistently in the section 3.3: MAC1 versus M1.",
+    "notes": "Section 3.3 uses IP1 and MAC1 for the IP and MAC addresses in the matching Proxy ARP/ND entry. The PE uses that same MAC1 address in the Target Link-Layer Address option of its Neighbor Advertisement. M1 is a typo.",
     "submit_date": "2026-11-17",
     "submitter_name": "Garri Djavadyan",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-18 16:45:47"
+    "verifier_name": "Gunter Van de Velde",
+    "update_date": "2026-12-03 09:58:05"
   },
   {
     "errata_id": "9319",
@@ -121832,7 +121832,7 @@
   {
     "errata_id": "9320",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "3.5.2",
     "orig_text": "....\r\n   organizationId        String                  Title   (Section 2.2.5) \r\n   ....\r\n   preferredLanguages    String[LanguagePref]    Card  (Section 2.3.4)",
@@ -121841,8 +121841,8 @@
     "submit_date": "2026-11-19",
     "submitter_name": "Mario Loffredo",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-23 18:32:08"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:40:07"
   },
   {
     "errata_id": "9321",
@@ -121862,7 +121862,7 @@
   {
     "errata_id": "9322",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.7.1, Figure 39",
     "orig_text": "{\r\n     \"name\": {\r\n       \"components\": [\r\n         { \"kind\": \"title\", \"value\": \"Mr.\" },\r\n         { \"kind\": \"given\", \"value\": \"Ivan\" },\r\n         { \"kind\": \"given2\", \"value\": \"Petrovich\" },\r\n         { \"kind\": \"surname\", \"value\": \"Vasiliev\" }\r\n       ]\r\n     },\r\n     \"localizations\": {\r\n       \"uk-Cyrl\": {\r\n         \"name\": {\r\n           \"components\": [\r\n             { \"kind\": \"title\", \"value\": \"г-н\" },\r\n             { \"kind\": \"given\", \"value\": \"Иван\" },\r\n             { \"kind\": \"given2\", \"value\": \"Петрович\" },\r\n             { \"kind\": \"surname\", \"value\": \"Васильев\" }\r\n           ]\r\n         }\r\n       }\r\n     }\r\n   }",
@@ -121871,13 +121871,13 @@
     "submit_date": "2026-11-19",
     "submitter_name": "Mario Loffredo",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-23 18:43:24"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:40:31"
   },
   {
     "errata_id": "9323",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "2.6.1, Figure 35",
     "orig_text": "\"cryptoKeys\": {\r\n     \"mykey2\": {\r\n       \"uri\": \"data:application/pgp-keys;base64,LS0tLS1CRUdJTiBSU0EgUFVC\r\n               TElDIEtFWS0tLS0tCk1JSUJDZ0tDQVFFQSt4R1ovd2N6OXVnRnBQMDdOc\r\n               3BvNlUxN2wwWWhGaUZweHhVNHBUazNMaWZ6OVIzenNJc3UKRVJ3dGE3K2\r\n               ZXSWZ4T28yMDhldHQvamhza2lWb2RTRXQzUUJHaDRYQmlweVdvcEt3Wjk\r\n               zSEhhRFZaQUFMaS8yQQoreFRCdFdkRW83WEdVdWpLRHZDMi9hWkt1a2Zq\r\n               cE9pVUk4QWhMQWZqbWxjRC9VWjFRUGgwbUhzZ2xSTkNtcEN3Cm13U1hBO\r\n               VZObWh6K1BpQitEbWw0V1duS1cvVkhvMnVqVFh4cTcrZWZNVTRIMmZueT\r\n               NTZTNLWU9zRlBGR1oxVE4KUVNZbEZ1U2hXckhQdGlMbVVkUG9QNkNWMm1\r\n               NTDF0aytsN0RJSXFYclFoTFVLREFDZU01cm9NeDBrTGhVV0I4UAorMHVq\r\n               MUNObE5ONEpSWmxDN3hGZnFpTWJGUlU5WjRONll3SURBUUFCCi0tLS0tR\r\n               U5EIFJTQSBQVUJMSUMgS0VZLS0tLS0K\"\r\n     }\r\n   }",
@@ -121886,13 +121886,13 @@
     "submit_date": "2026-11-19",
     "submitter_name": "Mario Loffredo",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-23 18:46:00"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:40:44"
   },
   {
     "errata_id": "9324",
     "doc-id": "RFC9553",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "1.4.1",
     "orig_text": "For example, two Card (Section 2) objects might\r\nuse the same Ids in their respective photos properties.",
@@ -121901,8 +121901,8 @@
     "submit_date": "2026-11-19",
     "submitter_name": "Mario Loffredo",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-23 18:51:31"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:40:57"
   },
   {
     "errata_id": "9325",
@@ -122072,22 +122072,22 @@
   {
     "errata_id": "9335",
     "doc-id": "RFC9843",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "4.1.4.1",
     "orig_text": "Length (2 octets):\r\n      A 16-bit field indicating the total length, in octets, of the\r\n      subsequent fields.  For this sub-TLV, Length is set to 14.",
     "correct_text": "Length (2 octets):\r\n      A 16-bit field indicating the total length, in octets, of the\r\n      subsequent fields.  For this sub-TLV, Length is set to 12.",
-    "notes": "Figure 10 (OSPF FADRB Sub-TLV) defines the subsequent value fields following the 4-octet Type (2 octets) and Length (2 octets) header as three 32-bit words totaling 12 octets:\r\n\r\n  - Flags: 1 octet\r\n  - Reserved (completing the 32-bit word shown in Figure 10): 3 octets\r\n  - Reference Bandwidth: 4 octets\r\n  - Granularity Bandwidth: 4 octets\r\n  Total = 1 + 3 + 4 + 4 = 12 octets (not 14).\r\n\r\nConsistent with OSPF TLV framing rules (RFC 3630 Section 2.3.2, RFC 7684 Section 2.1, RFC 9350 Section 7) and all other OSPF sub-TLVs in RFC 9843 (Section 2.2 Length = 8 = 1 + 3 + 4; Section 3.2.1 Length = 4; Section 3.2.2 Length = 4 = 1 + 3), the Length field specifies the length in octets of the Value portion only and is 12 octets for this sub-TLV.\r\n\r\nSetting Length to 14 overstates the payload by 2 octets and violates 4-octet alignment: under RFC 3630 Section 2.3.2 (which pads sub-TLVs to 4-octet boundaries), a standards-compliant receiver rounds Length = 14 up to 16 value octets (20 total octets instead of 16), either rejecting the enclosing OSPF FAD TLV as truncated or skipping 4 octets into the next sub-TLV.\r\n\r\n(Secondary note: Figure 10 also omits the explicit field definition for \"Reserved (3 octets)\" in the \"where:\" list and shifts the vertical divider between Flags and Reserved slightly left of bit 8 in the ASCII diagram; compare Figure 2 in Section 2.2.)",
+    "notes": "Figure 10 (OSPF FADRB Sub-TLV) defines the subsequent value fields following the 4-octet Type (2 octets) and Length (2 octets) header as three 32-bit words totaling 12 octets:\r\n\r\n  - Flags: 1 octet\r\n  - Reserved (completing the 32-bit word shown in Figure 10): 3 octets\r\n  - Reference Bandwidth: 4 octets\r\n  - Granularity Bandwidth: 4 octets\r\n  Total = 1 + 3 + 4 + 4 = 12 octets (not 14).\r\n\r\nConsistent with OSPF TLV framing rules (RFC 3630 Section 2.3.2, RFC 7684 Section 2.1, RFC 9350 Section 7) and all other OSPF sub-TLVs in RFC 9843 (Section 2.2 Length = 8 = 1 + 3 + 4; Section 3.2.1 Length = 4; Section 3.2.2 Length = 4 = 1 + 3), the Length field specifies the length in octets of the Value portion only and is 12 octets for this sub-TLV.",
     "submit_date": "2026-11-25",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-26 00:35:23"
+    "verifier_name": "Gunter Van de Velde",
+    "update_date": "2026-12-03 08:49:45"
   },
   {
     "errata_id": "9336",
     "doc-id": "RFC10057",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5.4",
     "orig_text": "leaf co-routed {\r\n         when \"/te:te/te:tunnels/te:tunnel/te:bidirectional = 'true'\" {\r\n           description\r\n             \"Applicable to bidirectional tunnels only.\";\r\n         }\r\n         type boolean;\r\n         default \"false\";\r\n         description\r\n           \"When set to true, indicates whether the reverse path must\r\n            be co-routed with the primary.\";\r\n       }",
@@ -122096,23 +122096,23 @@
     "submit_date": "2026-11-25",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-26 00:56:55"
+    "verifier_name": "Jim Guichard",
+    "update_date": "2026-12-03 12:56:00"
   },
   {
     "errata_id": "9337",
     "doc-id": "RFC4750",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "2.1.7",
     "orig_text": "The Neighbor Table and the Virtual Neighbor Table describe the\r\n   neighbors to the OSPF Process.",
-    "correct_text": "The Neighbor Table and the Virtual Neighbor Table describe the\r\n   neighbors to the OSPF Process. It should be noted that Neighbor table has a\r\n   limitation. The index definition of ospfNbrTable does not guarantee unique\r\n   identification of OSPF neighbor entries in a topology where multiple\r\n   unnumbered interfaces on one router connect to numbered interfaces on another router.",
-    "notes": "1. Introduction\r\n\r\nThe index definition of ospfNbrTable does not guarantee unique identification of\r\nOSPF neighbor entries in a topology where multiple unnumbered interfaces on one \r\nrouter connect to numbered interfaces on another router.\r\n\r\nThis can result in duplicate SNMP table indexes for distinct OSPF neighbor adjacencies.\r\n\r\n2. Existing specification\r\n\r\nRFC 4750 defines the index of ospfNbrEntry as:\r\n\r\nINDEX { ospfNbrIpAddr, ospfNbrAddressLessIndex }\r\n\r\nThe specification defines ospfNbrAddressLessIndex as follows:\r\n\r\n    On an interface having an IP address, its value is zero.\r\n    On an addressless interface, its value is the corresponding ifIndex in the IF-MIB.\r\n\r\nAdditionally, ospfNbrIpAddr represents the IP source address used by the neighbor.\r\nFor addressless links, this is the address of another interface belonging to the neighbor.\r\n\r\n3. Problem scenario\r\n\r\nConsider the following topology:\r\n\r\n                  Router R1\r\n             (Two unnumbered interfaces)\r\n\r\n                Gi0/0       Gi0/1\r\n               ifIndex 10  ifIndex 11\r\n                   |          |\r\n                   |          |\r\n                   |          |\r\n               Gi0/0       Gi0/1\r\n             10.1.1.2     10.1.2.2\r\n\r\n                  Router R2\r\n              (Numbered interfaces)\r\n\r\nAssumptions:\r\n\r\n    R1 has two unnumbered interfaces.\r\n    R2 has two numbered interfaces.\r\n    Both interfaces establish independent OSPF adjacencies.\r\n    R1 uses the same IP source address for OSPF packets transmitted over both unnumbered interfaces.\r\n\r\nLet the common source IP address used by R1 be X.X.X.X.\r\n\r\n4. Resulting SNMP table entries on R2\r\n\r\nSince R2's interfaces are numbered, RFC 4750 requires ospfNbrAddressLessIndex to be zero for both entries.\r\n\r\nConsequently, the resulting neighbor table entries would be:\r\nospfNbrIpAddr\tospfNbrAddressLessIndex\tospfNbrRtrId\r\nX.X.X.X           0                     1.1.1.1\r\nX.X.X.X           0                     1.1.1.1\r\n\r\nBoth entries have the same composite index:\r\n\r\n(X.X.X.X, 0)\r\n\r\nHowever, they represent two distinct OSPF adjacencies established over two different physical interfaces.\r\n\r\nThis creates an SNMP table indexing collision.",
+    "correct_text": "The Neighbor Table and the Virtual Neighbor Table describe the neighbors to the OSPF Process. If a router receives OSPF packets from the same neighbor over two numbered point-to-point interfaces, and the neighbor uses the same source IP address on both links, the Neighbor Table cannot represent the two adjacencies as separate rows.",
+    "notes": "Consider two routers, R1 and R2, connected by two point-to-point links. R1’s interfaces are unnumbered, and it uses the same source address, 192.0.2.1, for OSPF packets on both links. R2’s interfaces are numbered. OSPF can maintain a separate adjacency on each link because it tracks neighbors on each receiving interface.\r\n\r\nThe problem arises when R2 reports those adjacencies in ospfNbrTable. RFC 4750 defines the row index using two values. The first, ospfNbrIpAddr, is the neighbor’s source address, so it is 192.0.2.1 on both links. The second, ospfNbrAddressLessIndex, is zero for both links because R2’s own interfaces are numbered. Both adjacencies therefore map to the same index, (192.0.2.1, 0), and an SNMP manager cannot retrieve them as separate rows.",
     "submit_date": "2026-11-25",
     "submitter_name": "Ramakrishna DTV",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-11-26 00:59:13"
+    "verifier_name": "Gunter Van de Velde",
+    "update_date": "2026-12-03 09:44:08"
   },
   {
     "errata_id": "9338",
@@ -122237,7 +122237,7 @@
   {
     "errata_id": "9345",
     "doc-id": "RFC9903",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "3",
     "orig_text": "augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/\"\r\n           + \"ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/\"\r\n           + \"ospf:extended-prefix-opaque\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR Extended Prefix Range TLV in OSPFv2 Type 10 (area-scoped)\r\n          Extended Prefix Opaque LSAs.\";\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 4\";\r\n       uses ospfv2-extended-prefix-range-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:database/\"\r\n           + \"ospf:as-scope-lsa-type/ospf:as-scope-lsas/\"\r\n           + \"ospf:as-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/\"\r\n           + \"ospf:extended-prefix-opaque\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR Extended Prefix Range TLV in OSPFv2 Type 11 (AS-scoped)\r\n          Extended Prefix Opaque LSAs.\";\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 4\";\r\n       uses ospfv2-extended-prefix-range-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/\"\r\n           + \"ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/\"\r\n           + \"ospf:extended-prefix-opaque/ospf:extended-prefix-tlv\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLVs for OSPFv2 Extended Prefix TLVs\r\n          in OSPFv2 Type 10 (area-scoped) Extended Prefix Opaque LSAs.\";\r\n       uses ospfv2-prefix-sid-sub-tlvs;\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 5\";\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:database/\"\r\n           + \"ospf:as-scope-lsa-type/ospf:as-scope-lsas/\"\r\n           + \"ospf:as-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/\"\r\n           + \"ospf:extended-prefix-opaque/ospf:extended-prefix-tlv\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLVs for OSPFv2 Extended Prefix TLVs\r\n          in OSPFv2 Type 11 (AS-scoped) Extended Prefix Opaque LSAs.\";\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 5\";\r\n       uses ospfv2-prefix-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/\"\r\n           + \"ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/\"\r\n           + \"ospf:extended-link-opaque/ospf:extended-link-tlv\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR TLVs for OSPFv2 Extended Link TLV in OSPFv2 Type 10\r\n          (area-scoped) Extended Link Opaque LSAs.\";\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 6\";\r\n       uses ospfv2-adj-sid-sub-tlvs;\r\n       uses ospfv2-lan-adj-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/\"\r\n           + \"ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/ospf:ri-opaque\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR TLVs for OSPFv2 Router Information Type 10 (area-scoped)\r\n          Opaque LSAs\";\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 3\";\r\n       uses sr-algorithm-tlv;\r\n       uses sid-range-tlvs;\r\n       uses local-block-tlvs;\r\n       uses srms-preference-tlv;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:database/\"\r\n           + \"ospf:as-scope-lsa-type/ospf:as-scope-lsas/\"\r\n           + \"ospf:as-scope-lsa/ospf:version/ospf:ospfv2/\"\r\n           + \"ospf:ospfv2/ospf:body/ospf:opaque/ospf:ri-opaque\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv2')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv2.\";\r\n       }\r\n       description\r\n         \"SR TLVs for OSPFv2 Router Information Type 11 (AS-scoped)\r\n          Opaque LSAs.\";\r\n       reference\r\n         \"RFC 8665: OSPF Extensions for Segment Routing, Section 3\";\r\n       uses sr-algorithm-tlv;\r\n       uses sid-range-tlvs;\r\n       uses local-block-tlvs;\r\n       uses srms-preference-tlv;\r\n     }\r\n\r\n     /* Augmentations for OSPFv3 LSAs. */\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:database/\"\r\n           + \"ospf:as-scope-lsa-type/ospf:as-scope-lsas/\"\r\n           + \"ospf:as-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospf:router-information\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR-specific TLVs for OSPFv3 Router Information LSA\r\n          (area-scoped).\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 4\";\r\n       uses sr-algorithm-tlv;\r\n       uses sid-range-tlvs;\r\n       uses local-block-tlvs;\r\n       uses srms-preference-tlv;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/\"\r\n           + \"ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospf:router-information\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR-specific TLVs for OSPFv3 Router Information LSA\r\n          (AS-scoped).\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 4\";\r\n       uses sr-algorithm-tlv;\r\n       uses sid-range-tlvs;\r\n       uses local-block-tlvs;\r\n       uses srms-preference-tlv;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-intra-area-prefix\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       uses ospfv3-extended-prefix-range-tlvs;\r\n       description\r\n         \"SR Extended Prefix Range TLVs in OSPFv3\r\n          E-Intra-Area-Prefix LSAs.\";\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-inter-area-prefix\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Extended Prefix Range TLVs in OSPFv3\r\n          E-Inter-Area-Prefix LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 5\";\r\n       uses ospfv3-extended-prefix-range-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:database/\"\r\n           + \"ospf:as-scope-lsa-type/ospf:as-scope-lsas/\"\r\n           + \"ospf:as-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-as-external\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Extended Prefix Range TLVs in OSPFv3 E-AS-External LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 5\";\r\n       uses ospfv3-extended-prefix-range-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-nssa\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Extended Prefix Range TLVs in OSPFv3 E-NSSA LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 5\";\r\n       uses ospfv3-extended-prefix-range-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:interfaces/\"\r\n           + \"ospf:interface/\"\r\n           + \"ospf:database/ospf:link-scope-lsa-type/\"\r\n           + \"ospf:link-scope-lsas/ospf:link-scope-lsa/\"\r\n           + \"ospf:version/ospf:ospfv3/ospf:ospfv3/\"\r\n           + \"ospf:body/ospfv3-e-lsa:e-link/\"\r\n           + \"ospfv3-e-lsa:e-link-tlvs/ospfv3-e-lsa:intra-prefix-tlv/\"\r\n           + \"ospfv3-e-lsa:sub-tlvs\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLV in OSPFv3 Intra-Area-Prefix\r\n          TLV for OSPFv3 E-Link LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 6\";\r\n       uses ospfv3-prefix-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-intra-area-prefix/\"\r\n           + \"ospfv3-e-lsa:e-intra-prefix-tlvs/\"\r\n           + \"ospfv3-e-lsa:intra-prefix-tlv/\"\r\n           + \"ospfv3-e-lsa:sub-tlvs\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3\r\n            E-Router LSAs.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLV in OSPFv3 Intra-Area-Prefix\r\n          TLV for OSPFv3 E-Intra-Area-Prefix LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 6\";\r\n       uses ospfv3-prefix-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-inter-area-prefix/\"\r\n           + \"ospfv3-e-lsa:e-inter-prefix-tlvs/\"\r\n           + \"ospfv3-e-lsa:inter-prefix-tlv/\"\r\n           + \"ospfv3-e-lsa:sub-tlvs\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLV in OSPFv3 Intra-Area-Prefix\r\n          TLV for OSPFv3 E-Inter-Area-Prefix LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 6\";\r\n       uses ospfv3-prefix-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:database/\"\r\n           + \"ospf:as-scope-lsa-type/ospf:as-scope-lsas/\"\r\n           + \"ospf:as-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-as-external/\"\r\n           + \"ospfv3-e-lsa:e-external-tlvs/\"\r\n           + \"ospfv3-e-lsa:external-prefix-tlv/\"\r\n           + \"ospfv3-e-lsa:sub-tlvs\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLV in OSPFv3 External-Prefix TLV\r\n          for OSPFv3 E-AS-External LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 6\";\r\n       uses ospfv3-prefix-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-nssa/\"\r\n           + \"ospfv3-e-lsa:e-external-tlvs/\"\r\n           + \"ospfv3-e-lsa:external-prefix-tlv/\"\r\n           + \"ospfv3-e-lsa:sub-tlvs\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3.\";\r\n       }\r\n       description\r\n         \"SR Prefix-SID Sub-TLV in OSPFv3 External-Prefix TLV\r\n          for OSPFv3 E-NSSA LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 6\";\r\n       uses ospfv3-prefix-sid-sub-tlvs;\r\n     }\r\n\r\n     augment \"/rt:routing/\"\r\n           + \"rt:control-plane-protocols/rt:control-plane-protocol/\"\r\n           + \"ospf:ospf/ospf:areas/ospf:area/ospf:database/\"\r\n           + \"ospf:area-scope-lsa-type/ospf:area-scope-lsas/\"\r\n           + \"ospf:area-scope-lsa/ospf:version/ospf:ospfv3/\"\r\n           + \"ospf:ospfv3/ospf:body/ospfv3-e-lsa:e-router/\"\r\n           + \"ospfv3-e-lsa:e-router-tlvs/ospfv3-e-lsa:link-tlv/\"\r\n           + \"ospfv3-e-lsa:sub-tlvs\" {\r\n       when \"derived-from(/rt:routing/rt:control-plane-protocols/\"\r\n          + \"rt:control-plane-protocol/rt:type, 'ospf:ospfv3')\" {\r\n         description\r\n           \"This augmentation is only valid for OSPFv3\r\n            E-Router LSAs.\";\r\n       }\r\n       description\r\n         \"SR Sub-TLVs in OSPFv3 Router-Link TLV for OSPFv3 E-Router\r\n          LSAs.\";\r\n       reference\r\n         \"RFC 8666: OSPFv3 Extensions for Segment Routing, Section 7\";\r\n       uses ospfv3-adj-sid-sub-tlvs;\r\n       uses ospfv3-lan-adj-sid-sub-tlvs;\r\n     }",
@@ -122246,8 +122246,8 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:04:18"
+    "verifier_name": "Gunter Van de Velde",
+    "update_date": "2026-12-03 09:19:12"
   },
   {
     "errata_id": "9346",
@@ -122327,7 +122327,7 @@
   {
     "errata_id": "9350",
     "doc-id": "RFC8873",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "4.1",
     "orig_text": "transport  /= \"dc\"\r\n       ; Add \"dc\" to existing transports per Section 9 of [RFC4975]",
@@ -122336,8 +122336,8 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:06:55"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:49:39"
   },
   {
     "errata_id": "9351",
@@ -122387,7 +122387,7 @@
   {
     "errata_id": "9354",
     "doc-id": "RFC8443",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "3",
     "orig_text": "{\r\n     \"orig\":{\"tn\":\"12155550112\"},\r\n     \"dest\":{[\"tn\":\"12125550113\"]},\r\n     \"iat\":1443208345,\r\n     \"rph\":{\"auth\":[\"ets.0\", \"wps.0\"]}\r\n    }",
@@ -122396,13 +122396,13 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:08:13"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:45:06"
   },
   {
     "errata_id": "9355",
     "doc-id": "RFC8347",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix A",
     "orig_text": "(1) Configuration instance data (page 41):\r\n                   \"virtual-ipv6-addresses\": {\r\n                     \"virtual-ipv6-address\": [\r\n                       \"ipv6-address\": \"fe80::1\"\r\n                     ]\r\n                   }\r\n\r\n(2) Operational state data (pages 42-43):\r\n               {\r\n                 \"ip\": \"fe80::11\",\r\n                 \"prefix-length\": 64,\r\n                 \"origin\": \"static\",\r\n                 \"status\": \"preferred\"\r\n               }\r\n             ]\r\n             \"ietf-vrrp:vrrp\": {\r\n...\r\n                   \"preempt\": {\r\n                     \"enabled\": true,\r\n                     \"hold-time\": 0\r\n                   }\r\n                   \"priority\": 200,\r\n                   \"accept-mode\": false,\r\n                   \"advertise-interval-centi-sec\": 50,\r\n                   \"virtual-ipv6-addresses\": {\r\n                     \"virtual-ipv6-address\": [\r\n                       \"ipv6-address\": \"fe80::1\"\r\n                     ]\r\n                   },\r\n...\r\n                   \"statistics\": {\r\n                     \"discontinuity-datetime\":\r\n                       \"2016-10-24T17:11:27+02:00\",\r\n                     \"master-transitions\": 2,\r\n                     \"advertisement-rcvd\": 20,\r\n                     \"advertisement-sent\": 12,\r\n                     \"interval-errors\": 0,\r\n                     \"priority-zero-pkts-rcvd\": 0,\r\n                     \"priority-zero-pkts-sent\": 0,\r\n                     \"invalid-type-pkts-rcvd\": 0,\r\n                     \"address-list-errors\": 0,\r\n                     \"packet-length-errors\": 1\r\n                   }\r\n\r\n(3) Global VRRP operational state data (page 44):\r\n       \"statistics\": {\r\n         \"discontinuity-datetime\": \"2016-10-24T17:11:27+02:00\",\r\n         \"checksum-errors\": 2,\r\n         \"version-errors\": 0,\r\n         \"vrid-errors\": 0,\r\n         \"ip-ttl-errors\": 1\r\n       }",
@@ -122411,8 +122411,8 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:09:37"
+    "verifier_name": "Jim Guichard",
+    "update_date": "2026-12-03 13:02:34"
   },
   {
     "errata_id": "9356",
@@ -122492,7 +122492,7 @@
   {
     "errata_id": "9360",
     "doc-id": "RFC7199",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "4.1",
     "orig_text": "<xs:element name=\"requestPolicyUri\">\r\n       <xs:complexType name=\"empty\"/>\r\n     </xs:element>",
@@ -122501,13 +122501,13 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:11:46"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:05:35"
   },
   {
     "errata_id": "9361",
     "doc-id": "RFC7840",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "<xs:element name=\"requestRoutingInformation\">\r\n        <xs:complexType name=\"empty\">\r\n           <xs:attribute name=\"service\" type=\"xs:anyUri\"\r\n               use=\"optional\" default=\"urn:service:sos\"/>\r\n        </xs:complexType>\r\n     </xs:element>",
@@ -122516,13 +122516,13 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:12:18"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:06:20"
   },
   {
     "errata_id": "9362",
     "doc-id": "RFC7463",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "<xs:element name=\"joined-dialog\" minOccurs=\"0\"\r\n                                            maxOccurs=\"unbounded\">\r\n           <xs:complexType>\r\n               <xs:attribute name=\"call-id\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"local-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"remote-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n           </xs:complexType>\r\n      </xs:element>\r\n\r\n      <xs:element name=\"replaced-dialog\" minOccurs=\"0\"\r\n                                             maxOccurs=\"unbounded\">\r\n           <xs:complexType>\r\n               <xs:attribute name=\"call-id\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"local-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n               <xs:attribute name=\"remote-tag\" type=\"xs:string\"\r\n                 use=\"mandatory\"/>\r\n           </xs:complexType>\r\n       </xs:element>\r\n\r\n       <xs:element name=\"appearance\" minOccurs=\"0\" maxOccurs=\"1\">\r\n           <xs:simpleType type=\"xs:integer\">\r\n           </xs:simpleType>\r\n       </xs:element>\r\n\r\n       <xs:element name=\"exclusive\" minOccurs=\"0\" maxOccurs=\"1\">\r\n           <xs:simpleType type=\"xs:boolean\">\r\n           </xs:simpleType>\r\n       </xs:element>",
@@ -122531,13 +122531,13 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:12:45"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:58:11"
   },
   {
     "errata_id": "9363",
     "doc-id": "RFC7808",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "5.4.1",
     "orig_text": "{\r\n         \"name\": \"Standard\",\r\n         \"onset\": \"2008-11-02T06:00:00Z\",\r\n         \"utc-offset-from\": -14400,\r\n         \"utc-offset-to\": -18000\r\n       },\r\n     ]\r\n   }",
@@ -122546,13 +122546,13 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:13:03"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:37:37"
   },
   {
     "errata_id": "9364",
     "doc-id": "RFC7071",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "6.3",
     "orig_text": "{\r\n       \"application\": \"baseball\",\r\n       \"reputons:\" [\r\n         {\r\n           \"rater\": \"baseball-reference.example.com\",\r\n           \"assertion\": \"hits-for-power\",\r\n           \"rated\": \"Alex Rodriguez\",\r\n           \"rating\": 0.99,\r\n           \"sample-size\": 50000\r\n         }\r\n       ]\r\n     }",
@@ -122561,13 +122561,13 @@
     "submit_date": "2026-11-26",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:13:20"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:49:15"
   },
   {
     "errata_id": "9365",
     "doc-id": "RFC6848",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5.5",
     "orig_text": "<xs:schema\r\n   targetNamespace=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr:ext\"\r\n   xmlns:ca=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr\"\r\n   xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n   xmlns:cae=\"urn:ietf:params:xml:ns:pidf:geopriv10:civicAddr:ext\"\r\n   xmlns:xml=\"http://www.w3.org/XML/1998/namespace\"\r\n   elementFormDefault=\"qualified\" attributeFormDefault=\"unqualified\">\r\n\r\n   <xs:import namespace=\"urn:ietf:params:xml:pidf:geopriv10:civicAddr\"/>",
@@ -122576,8 +122576,8 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:13:42"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:05:03"
   },
   {
     "errata_id": "9366",
@@ -122612,7 +122612,7 @@
   {
     "errata_id": "9368",
     "doc-id": "RFC6502",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "5.4",
     "orig_text": "This is the XML schema for the \"application/\r\n   xcon-conference-info-diff+xml\" data format.  The\r\n   \"urn:ietf:params:xml:schema:xml-patch-ops\" schema is defined in\r\n   [RFC5261].",
@@ -122621,13 +122621,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:17:08"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:57:09"
   },
   {
     "errata_id": "9369",
     "doc-id": "RFC6787",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "14.2.1",
     "orig_text": "<?xml version=\"1.0\"?>\r\n   <result xmlns=\"urn:ietf:params:xml:ns:mrcpv2\"\r\n           xmlns:ex=\"http://www.example.com/example\"\r\n           grammar=\"http://www.example.com/flight\">\r\n     <interpretation confidence=\"0.6\">\r\n        <instance>\r\n           <ex:airline>\r\n              <ex:to_city>Pittsburgh</ex:to_city>\r\n           <ex:airline>\r\n        <instance>\r\n        <input mode=\"speech\">\r\n           I want to go to Pittsburgh\r\n        </input>\r\n     </interpretation>\r\n     <interpretation confidence=\"0.4\"\r\n        <instance>\r\n           <ex:airline>\r\n              <ex:to_city>Stockholm</ex:to_city>\r\n           </ex:airline>\r\n        </instance>\r\n        <input>I want to go to Stockholm</input>\r\n     </interpretation>\r\n   </result>",
@@ -122636,8 +122636,8 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:17:33"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:56:19"
   },
   {
     "errata_id": "937",
@@ -122672,7 +122672,7 @@
   {
     "errata_id": "9371",
     "doc-id": "RFC5361",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "5",
     "orig_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n      <xs:schema\r\n        targetNamespace=\"urn:ietf:params:xml:ns:consent-rules\"\r\n        xmlns:cr=\"urn:ietf:params:xml:ns:consent-rules\"\r\n        xmlns:cp=\"urn:ietf:params:xml:ns:common-policy\"\r\n        xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n        elementFormDefault=\"qualified\"\r\n        attributeFormDefault=\"unqualified\">\r\n\r\n        <!-- Conditions -->\r\n        <xs:element name=\"recipient\" type=\"cp:identityType\"/>\r\n        <xs:element name=\"target\" type=\"cp:identityType\"/>\r\n\r\n       <!-- Actions -->\r\n       <xs:simpleType name=\"trans-values\">\r\n          <xs:restriction base=\"xs:string\">\r\n            <xs:enumeration value=\"deny\"/>\r\n            <xs:enumeration value=\"grant\"/>\r\n          </xs:restriction>\r\n        </xs:simpleType>\r\n\r\n        <xs:element name=\"trans-handling\">\r\n          <xs:complexType>\r\n            <xs:simpleContent>\r\n              <xs:extension base=\"trans-values\">\r\n                <xs:attribute name=\"perm-uri\" type=\"xs:anyURI\"\r\n                              use=\"required\"/>\r\n              </xs:extension>\r\n            </xs:simpleContent>\r\n          </xs:complexType>\r\n        </xs:element>\r\n\r\n      </xs:schema>",
@@ -122681,8 +122681,8 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:18:37"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:55:11"
   },
   {
     "errata_id": "9372",
@@ -122702,7 +122702,7 @@
   {
     "errata_id": "9373",
     "doc-id": "RFC5262",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "7",
     "orig_text": "The XML schema for the 'application/pidf-diff+xml' data format.  The\r\n   included schema \"urn:ietf:params:xml:schema:xml-patch-ops\" is defined\r\n   in [RFC5261], and the PIDF Schema \"pidf.xsd\" is imported from\r\n   [RFC3863].",
@@ -122711,13 +122711,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:19:29"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:53:47"
   },
   {
     "errata_id": "9374",
     "doc-id": "RFC5366",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n   <resource-lists xmlns=\"urn:ietf:params:xml:ns:resource-lists\"\r\n             xmlns:cp=\"urn:ietf:params:xml:ns:copyControl\">",
@@ -122726,13 +122726,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:19:45"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:36:21"
   },
   {
     "errata_id": "9375",
     "doc-id": "RFC4482",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "4",
     "orig_text": "<dm:person id=\"p1\">\r\n       <c:card>http://example.com/~alice/card.vcd</c:card>\r\n       <c:display-name>Alice Lewis</c:card>\r\n       <c:homepage>http://example.com/~alice</c:homepage>\r\n       <c:icon>http://example.com/~alice/me.png</c:icon>\r\n       <c:map>http://example.com/~alice/gml-map.xml</c:map>\r\n       <c:sound>http://example.com/~alice/hello.wav</c:sound>\r\n       <dm:timestamp>2005-11-21T09:00:00+05:00</dm:timestamp>\r\n     </dm:person>",
@@ -122741,13 +122741,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:19:58"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:52:19"
   },
   {
     "errata_id": "9376",
     "doc-id": "RFC4589",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "4",
     "orig_text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n   <xs:schema targetNamespace=\"urn:ietf:params:xml:ns:location-type\"\r\n      xmlns=\"urn:ietf:params:xml:ns:location-type\"\r\n      xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"\r\n      elementFormDefault=\"qualified\"\r\n      attributeFormDefault=\"unqualified\">\r\n\r\n     <xs:complexType name=\"empty\"/>\r\n\r\n      <xs:complexType name=\"Note_t\">\r\n        <xs:simpleContent>\r\n          <xs:extension base=\"xs:string\">\r\n            <xs:attribute ref=\"xml:lang\"/>\r\n          </xs:extension>\r\n        </xs:simpleContent>\r\n      </xs:complexType>\r\n\r\n     <xs:element name=\"aircraft\" type=\"empty\" />\r\n     <xs:element name=\"airport\" type=\"empty\" />\r\n     <xs:element name=\"arena\" type=\"empty\" />\r\n     <xs:element name=\"automobile\" type=\"empty\" />\r\n     <xs:element name=\"bank\" type=\"empty\" />\r\n     <xs:element name=\"bar\" type=\"empty\" />\r\n     <xs:element name=\"bicyle\" type=\"empty\" />\r\n     <xs:element name=\"bus\" type=\"empty\" />",
@@ -122756,13 +122756,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:20:14"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 22:04:18"
   },
   {
     "errata_id": "9377",
     "doc-id": "RFC4481",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "6.2",
     "orig_text": "6.2.  Schema Registration for Schema\r\n      'urn:ietf:params:xml:ns:pidf:timed-status'\r\n\r\n   URI:  urn:ietf:params:xml:ns:pidf:timed-status\r\n\r\n   Registrant Contact:  IESG\r\n\r\n   XML:  See Section 5",
@@ -122771,13 +122771,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:20:31"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:50:58"
   },
   {
     "errata_id": "9378",
     "doc-id": "RFC4331",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "6",
     "orig_text": "HTTP/1.1 507 Insufficient Storage\r\n      Content-Length: xxx\r\n      Content-Type: text/xml\r\n\r\n      <?xml version=\"1.0\">\r\n      <error xmlns=\"DAV:\">\r\n        <quota-not-exceeded/>\r\n      </error>",
@@ -122786,13 +122786,13 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:20:57"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:48:38"
   },
   {
     "errata_id": "9379",
     "doc-id": "RFC4575",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "9.3",
     "orig_text": "<head>\r\n     <meta http-equiv=\"content-type\"\r\n        content=\"text/html;charset=iso-8859-1\"/>\r\n     <title>Conference Information Namespace</title>\r\n\r\n   </head\r\n   <body>",
@@ -122801,8 +122801,8 @@
     "submit_date": "2026-11-27",
     "submitter_name": "Yan Chen",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:22:09"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:46:14"
   },
   {
     "errata_id": "938",
@@ -122837,7 +122837,7 @@
   {
     "errata_id": "9381",
     "doc-id": "RFC8288",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "Appendix B.2",
     "orig_text": "17.  For each relation_type in relation_types:\r\n            1.  Case-normalise relation_type to lowercase.\r\n            2.  Append a link object to links with the target\r\n                target_uri, relation type of relation_type, context of\r\n                context_uri, and target attributes target_attributes.\r\n\r\n   3.  Return links.",
@@ -122846,8 +122846,8 @@
     "submit_date": "2026-11-28",
     "submitter_name": "Antun Jurkovikj",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:24:02"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 20:47:41"
   },
   {
     "errata_id": "9382",
@@ -122927,7 +122927,7 @@
   {
     "errata_id": "9387",
     "doc-id": "RFC10050",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "3.1, Figure 1",
     "orig_text": "profile-name = lalpha *( [\"-\"] lalpha / DIGIT )",
@@ -122936,8 +122936,8 @@
     "submit_date": "2026-12-01",
     "submitter_name": "Robert Stepanek",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-01 16:28:34"
+    "verifier_name": "Andy Newton",
+    "update_date": "2026-12-02 21:44:03"
   },
   {
     "errata_id": "939",
