@@ -13,5 +13,50 @@
     "verifier_id": "",
     "verifier_name": "RFC Editor",
     "update_date": "2026-04-15 19:22:55"
+  },
+  {
+    "errata_id": "9397",
+    "doc-id": "RFC9953",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.2",
+    "orig_text": "For each element in the CBOR sequence of the \"docpath\" SvcParam value, a Uri-Path option MUST be added to the request.",
+    "correct_text": "For each length-value pair in the \"docpath\" SvcParam value the client MUST add one Uri-Path option in order containing the value octets.",
+    "notes": "Section 3.2 defines the docpath wire format as length-value pairs, like alpn, not as a CBOR sequence. For example, \"/dns\" is encoded as 03 64 6e 73; as CBOR it would be 63 64 6e 73. A client following the original text reads 03 as the integer 3. Only the root path \"/\" (no segments) parses the same either way.",
+    "submit_date": "2026-12-07",
+    "submitter_name": "Ziyue Dang",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-08 22:41:44"
+  },
+  {
+    "errata_id": "9398",
+    "doc-id": "RFC9953",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.2",
+    "orig_text": "If the request constructed this way receives a response, the same SVCB record MUST be used for construction of future DoC queries.",
+    "correct_text": "If the request constructed this way receives a successful DNS response, the same SVCB record MUST be used for construction of future DoC queries.",
+    "notes": "Section 4.3.1 requires a DoC server to report upstream errors, such as timeouts, as a DNS RCODE inside a 2.xx CoAP response. A server that has lost its upstream therefore still responds, with 2.05 and SERVFAIL. Under the original text, the client keeps that SVCB record and never falls back to the next one. \"Successful\" here refers to the DNS response, as in \"successful DNS messages\" in Section 9.4.",
+    "submit_date": "2026-12-07",
+    "submitter_name": "Ziyue Dang",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-08 22:42:04"
+  },
+  {
+    "errata_id": "9399",
+    "doc-id": "RFC9953",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.2",
+    "orig_text": "This can be achieved efficiently by setting that name in TLS Server Name Indication (SNI) [RFC8446] or by setting the Uri-Host option on each request.",
+    "correct_text": "This can be achieved efficiently by setting that name in TLS Server Name Indication (SNI) [RFC8446] or by setting the Uri-Host option on each request. Note that SNI sets the default value of the Uri-Host option only for CoAP over TLS (Section 8.5 of [RFC8323]). For CoAP over DTLS, the default value is the IP literal representing the\r\ndestination IP address of the request message (Section 5.10.1 of [RFC7252]), even if SNI is used, so a DTLS client needs to set the Uri-Host option.",
+    "notes": "The sentence says \"TLS\" on purpose; elsewhere the document says \"(D)TLS\" or names both, and the difference is easy to miss. A DTLS client that sets only SNI sends requests with the server's IP literal as Uri-Host. A server that serves DoC only under the hostname answers 4.04 (Not Found). The authors suggested adding the note.",
+    "submit_date": "2026-12-07",
+    "submitter_name": "Ziyue Dang",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-08 22:42:23"
   }
 ]

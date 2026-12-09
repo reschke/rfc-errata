@@ -28,5 +28,20 @@
     "verifier_id": "",
     "verifier_name": "Francesca Palombini",
     "update_date": "2024-10-29 14:40:21"
+  },
+  {
+    "errata_id": "9395",
+    "doc-id": "RFC9421",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.3.3",
+    "orig_text": "The hash function SHA-256 [RFC6234] is\r\n   applied to the signature base to create the digest content to which\r\n   the HMAC is applied, giving the signature result.",
+    "correct_text": "The hash function SHA-256 [RFC6234] is used as H in the HMAC\r\n   construction defined in [RFC2104].  Applying HMAC directly to the\r\n   signature base, without a separate prehash, produces the signature\r\n   result.",
+    "notes": "This replaces the second sentence of the first paragraph of\r\nSection 3.3.3. The published wording can be read as requiring a separate\r\nSHA-256 hash of the signature base before passing it to HMAC. In the\r\nRFC 2104 Section 2 construction, H is the underlying hash function\r\n(here SHA-256), and text is the message input (here the signature base).\r\n\r\nUsing the shared secret in Appendix B.1.5 and the signature base in\r\nAppendix B.2.5, direct HMAC-SHA256 reproduces the published signature.\r\nApplying a separate SHA-256 hash first produces a different value.\r\nImplementations following the two readings therefore disagree on this\r\nexample. The correction leaves the test vector unchanged.",
+    "submit_date": "2026-12-06",
+    "submitter_name": "Antun Jurkovikj",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-08 22:40:07"
   }
 ]

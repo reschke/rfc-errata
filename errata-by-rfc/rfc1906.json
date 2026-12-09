@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9390",
+    "doc-id": "RFC1906",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "8.1",
+    "orig_text": "INTEGER                    02 04 52 54 5d 76",
+    "correct_text": "INTEGER                    02 04 54 52 5d 76",
+    "notes": "The example encodes request-id 1414684022, which is 0x54525D76. The printed content octets 52 54 5d 76 decode to 1381260662 (0x52545D76); the first two octets are swapped. The same error appears in RFC 1449 section 8.1. RFC 3417 section 8.1, which obsoletes RFC 1906, prints the correct octets 54 52 5d 76. Found while testing a BER codec against this example; checked with an independent decoder.",
+    "submit_date": "2026-12-04",
+    "submitter_name": "Rene Oude Vrielink",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-08 22:38:23"
+  }
+]
