@@ -73,5 +73,20 @@
     "verifier_id": "",
     "verifier_name": null,
     "update_date": "2026-09-02 18:57:39"
+  },
+  {
+    "errata_id": "9404",
+    "doc-id": "RFC9846",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "4.2.2",
+    "orig_text": "*  Updating the \"pre_shared_key\" extension if present by recomputing the \"obfuscated_ticket_age\" and binder values and (optionally) removing any PSKs which are incompatible with the server's indicated cipher suite.",
+    "correct_text": "*  Updating the \"pre_shared_key\" extension if present by recomputing the \"obfuscated_ticket_age\" and binder values and (optionally) removing any PSKs which are incompatible with the server's indicated cipher suite (this may lead to the extension being omitted if it becomes empty as a result).",
+    "notes": "The encoding of `OfferedPsks` does not admit an empty set of PSK offers. The \"removing any PSKs which are incompatible\" step can lead to zero compatible PSKs which is an unencodable situation -- as written the RFC in this area is unimplementable. Therefore, removal of the extension must be allowed. This matches implementations.",
+    "submit_date": "2026-12-11",
+    "submitter_name": "Joe Birr-Pixton",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-11 15:06:06"
   }
 ]
