@@ -13,5 +13,35 @@
     "verifier_id": "",
     "verifier_name": "Andy Newton",
     "update_date": "2025-11-07 13:09:38"
+  },
+  {
+    "errata_id": "9408",
+    "doc-id": "RFC8949",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "2",
+    "orig_text": "The last sentence in paragraph 1 of section 2:\r\n\r\n   Applications can then create a subset of the resulting extended\r\n   generic data model to build their specific data models.\r\n\r\nParagraph 3 in section 2.1:\r\n\r\n   In other words, the basic generic data model is stable as defined\r\n   in this document, while the extended generic data model expands by\r\n   the registration of new simple values or tag numbers, but never\r\n   shrinks.",
+    "correct_text": "In Section 2, replace the last sentence of paragraph 1 with:\r\n\r\n   Each combination of these extensions defines its own extended\r\n   generic data model (Section 2.1).  A protocol's specific data model\r\n   (Section 2.2) is a subset of the basic generic data model or of one\r\n   of the extended generic data models.\r\n\r\nIn Section 2.1, add after paragraph 2:\r\n\r\n   There is not one extended generic data model but one for each\r\n   combination of extensions in use: N extensions give 2^N - 1\r\n   extended generic data models, and the basic generic data model is\r\n   the case where none is in use.  Where this document refers to \"the\r\n   extended generic data model\", it means one that includes the\r\n   extensions under discussion.\r\n\r\nIn Section 2.1, replace paragraph 3 with:\r\n\r\n   The basic generic data model is fixed by this document.  Each\r\n   registration of a new simple value or tag number adds an\r\n   extension, and with it new extended generic data models; no\r\n   registration removes one.",
+    "notes": "There was a design change from a single extended data model to\r\nmultiple that was started in early 2018 but never completed.  The\r\nheading was changed to plural.  Parts of section 3.4.3 were written\r\nimplying and requiring multiple extended data models.  This errata\r\ncompletes the change to multiple extended data models.",
+    "submit_date": "2026-12-12",
+    "submitter_name": "Laurence Lundblade",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:06:42"
+  },
+  {
+    "errata_id": "9409",
+    "doc-id": "RFC8949",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.4.3",
+    "orig_text": "The second sentence of paragraph 1:\r\n\r\n   In the basic generic data model, bignum values are not equal to\r\n   integers from the same model, but the extended generic data model\r\n   created by this tag definition defines equivalence based on numeric\r\n   value, and preferred serialization (Section 4.1) never makes use of\r\n   bignums that also can be expressed as basic integers (see below).",
+    "correct_text": "Replace the second sentence of paragraph 1 with:\r\n\r\n   In every extended generic data model in which tag number 2 or 3 is\r\n   in use, a bignum with that tag number is an integer, of the same\r\n   type as integers encoded with major type 0 or 1.  Where major type\r\n   0 or 1 can encode the same value, a bignum is that same integer,\r\n   never a separate one; beyond that range, bignums extend the integer\r\n   type.  This holds in every data model that has bignums.  This holds\r\n   no matter what serialization is used to encode the value.",
+    "notes": "The corrected text is direct and explicit that bignums are integers,\r\nthe same as those encoded with major types 0 and 1.  It is clear that\r\nthis is for every extended generic data model that uses bignums.\r\nIt is clear that equivalence has nothing to do with the serialization\r\nused.  It removes the incorrect statement that bignums exist in the\r\nbasic generic data model.  This erratum is partly reliant on the\r\nerratum about Sections 2 and 2.1 (extended generic data models)\r\nsubmitted on 12 December 2026.",
+    "submit_date": "2026-12-12",
+    "submitter_name": "Laurence Lundblade",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:06:59"
   }
 ]

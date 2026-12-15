@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9406",
+    "doc-id": "RFC8701",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "GLOBAL",
+    "orig_text": "<null>",
+    "correct_text": "<not-null>",
+    "notes": "The \"IANA Considerations\" section is missing the updates for these three registries:\r\n1. SignatureScheme\r\n2. Versions (there isn't a registry for that in the first place)\r\n3. PskKeyExchangeModes\r\n\r\nAs there isn't a registry for Versions, maybe that doesn't need an update.",
+    "submit_date": "2026-12-11",
+    "submitter_name": "Rich Salz",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:04:04"
+  }
+]

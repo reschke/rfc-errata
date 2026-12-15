@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9417",
+    "doc-id": "RFC9603",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.2.1",
+    "orig_text": "On receiving an SRv6-ERO, a PCC MUST validate that the Length field,\r\nthe S bit, the F bit, the T bit, and the NT field are consistent, as\r\nfollows:\r\n\r\n*  If NT=0, the F bit MUST be 1, the S bit MUST be zero, and the\r\n   Length MUST be 24.\r\n\r\n*  If NT=2, the F bit MUST be zero.  If the S bit is 1, the Length\r\n   MUST be 24; otherwise, the Length MUST be 40.\r\n\r\n*  If NT=4, the F bit MUST be zero.  If the S bit is 1, the Length\r\n   MUST be 40; otherwise, the Length MUST be 56.\r\n\r\n*  If NT=6, the F bit MUST be zero.  If the S bit is 1, the Length\r\n   MUST be 48; otherwise, the Length MUST be 64.\r\n\r\n*  If the T bit is 1, then the S bit MUST be zero.",
+    "correct_text": "On receiving an SRv6-ERO, a PCC MUST validate that the Length field,\r\nthe S bit, the F bit, the T bit, and the NT field are consistent, as\r\nfollows:\r\n\r\n*  If NT=0, the F bit MUST be 1 and the S bit MUST be zero.  If the T\r\n   bit is 0, the Length MUST be 24; if the T bit is 1, the Length\r\n   MUST be 32.\r\n\r\n*  If NT=2, the F bit MUST be zero.  If the S bit is 1, the Length\r\n   MUST be 24; otherwise, if the T bit is 0, the Length MUST be 40,\r\n   and if the T bit is 1, the Length MUST be 48.\r\n\r\n*  If NT=4, the F bit MUST be zero.  If the S bit is 1, the Length\r\n   MUST be 40; otherwise, if the T bit is 0, the Length MUST be 56,\r\n   and if the T bit is 1, the Length MUST be 64.\r\n\r\n*  If NT=6, the F bit MUST be zero.  If the S bit is 1, the Length\r\n   MUST be 48; otherwise, if the T bit is 0, the Length MUST be 64,\r\n   and if the T bit is 1, the Length MUST be 72.\r\n\r\n*  If the T bit is 1, then the S bit MUST be zero.",
+    "notes": "Section 4.3.1 defines Length as the total subobject length in octets.\r\nWhen S=0 and T=1, the subobject includes an 8-octet SID Structure\r\n(Section 4.3.1.1, Figure 3).  The four checks in Section 5.2.1 omit\r\nthese 8 octets.\r\n\r\nFor example, with NT=2, F=0, S=0, and T=1, the fixed fields occupy\r\n8 octets, the SRv6 SID 16, the IPv6 Node ID NAI 16, and the SID\r\nStructure 8.  The total is 48 octets.  The current check requires 40,\r\nso the PCC must treat the entire ERO as invalid and send a PCErr\r\nmessage with Error-Type 10 and Error-value 11 (Malformed object).\r\n\r\nThe correction changes only the lengths for S=0 and T=1.  Section\r\n5.3 applies the same length checks to SRv6-RRO subobjects.  Neither\r\nof the exceptions in that section concerns the SID Structure.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Qinru Shi",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:12:16"
+  }
+]

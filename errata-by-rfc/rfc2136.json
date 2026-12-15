@@ -28,5 +28,35 @@
     "verifier_id": "",
     "verifier_name": "Brian Haberman",
     "update_date": "2019-09-10 16:09:03"
+  },
+  {
+    "errata_id": "9410",
+    "doc-id": "RFC2136",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.4.2.7",
+    "orig_text": "elsif (rr.class == NONE)\r\n                if (rr.type == SOA)\r\n                     next [rr]\r\n                if (rr.type == NS && zone_rrset<rr.name, NS> == rr)\r\n                     next [rr]\r\n                zone_rr<rr.name, rr.type, rr.data> = Nil",
+    "correct_text": "elsif (rr.class == NONE)\r\n                if (rr.type == SOA)\r\n                     next [rr]\r\n                if (rr.name == zname && rr.type == NS &&\r\n                    zone_rrset<rr.name, NS> == rr)\r\n                     next [rr]\r\n                zone_rr<rr.name, rr.type, rr.data> = Nil",
+    "notes": "Section 3.4.2.4 specifies that when deleting an RR with CLASS=NONE, the matching Zone RR is deleted \"unless the NAME is the same as ZNAME and either the TYPE is SOA or the TYPE is NS and the matching Zone RR is the only NS remaining in the RRset, in which case this Update RR is ignored.\"\r\n\r\nIn Section 3.4.2.7, the pseudocode for the `rr.class == NONE` branch omits the `rr.name == zname` check for `rr.type == NS` (unlike the immediately preceding `rr.class == ANY` branch, which explicitly checks `rr.name == zname`). As a result, when an UPDATE attempts to delete the last remaining NS RR at a child delegation point (`rr.name != zname`) using CLASS=NONE, the pseudocode skips the deletion, contradicting the normative text in Section 3.4.2.4. Per Section 1, the text is authoritative when pseudocode disagrees with it.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:08:24"
+  },
+  {
+    "errata_id": "9411",
+    "doc-id": "RFC2136",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.4.2.7",
+    "orig_text": "if (rr.type == SOA)\r\n                     if (!zone_rrset<rr.name, SOA> ||\r\n                         zone_rr<rr.name, SOA>.serial > rr.soa.serial)\r\n                          next [rr]",
+    "correct_text": "if (rr.type == SOA)\r\n                     if (!zone_rrset<rr.name, SOA> ||\r\n                         zone_rr<rr.name, SOA>.serial >= rr.soa.serial)\r\n                          next [rr]",
+    "notes": "Section 3.4.2.2 states: \"If the TYPE is SOA and there is no Zone SOA RR, or the new SOA.SERIAL is lower (according to [RFC1982]) than or equal to the current Zone SOA RR's SOA.SERIAL, the Update RR is ignored.\"\r\n\r\nIn Section 3.4.2.7, the pseudocode uses strict inequality (`>`) instead of `>=` (evaluated under RFC 1982 serial number arithmetic). Consequently, if an Update SOA RR has the same SOA.SERIAL as the current Zone SOA RR (for example, both have serial 100 while another field such as RNAME differs), the pseudocode does not skip the Update RR and proceeds to replace the existing Zone SOA RR, contradicting Section 3.4.2.2. Per Section 1, the text is authoritative when pseudocode disagrees with it.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:08:37"
   }
 ]

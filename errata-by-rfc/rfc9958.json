@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Madison Church",
     "update_date": "2026-07-24 16:19:16"
+  },
+  {
+    "errata_id": "9418",
+    "doc-id": "RFC9958",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.3",
+    "orig_text": "The field of cryptographic side-channel attacks potentially stands to gain a boost in attacker power once cryptanalytic techniques can be enhanced with quantum computation techniques [QuantSide].\r\n[...]\r\n[QuantSide] Xu, C., Erata, F., and J. Szefer, \"Exploration of Quantum Computer Power Side-Channels\", arXiv:2304.03315v2, 9 May 2023, <https://arxiv.org/pdf/2304.03315>.",
+    "correct_text": "The field of cryptographic side-channel attacks potentially stands to gain a boost in attacker power once cryptanalytic techniques can be enhanced with quantum computation techniques.",
+    "notes": "The reference [QuantSide] does not support the RFC statement. The cited work studies classical power side-channel attacks against quantum computers control electronics, rather than quantum-enhanced side-channel attacks against classical cryptographic implementations. The reference should be removed or replaced with an appropriate source, or the statement should be revised.",
+    "submit_date": "2026-12-13",
+    "submitter_name": "Guillaume Fumaroli",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:12:35"
   }
 ]

@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9413",
+    "doc-id": "RFC1032",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "POLICIES",
+    "orig_text": "Each segment of a domain name may contain up to 64 characters, but the\r\nNIC strongly advises DAs to choose names that are 12 characters or fewer,\r\nbecause behind every domain system there is a human being who must keep\r\ntrack of the names, addresses, contacts, and other data in a database.",
+    "correct_text": "Each segment of a domain name may contain up to 63 characters, but the\r\nNIC strongly advises DAs to choose names that are 12 characters or fewer,\r\nbecause behind every domain system there is a human being who must keep\r\ntrack of the names, addresses, contacts, and other data in a database.",
+    "notes": "RFC 1035 Section 2.3.4 (\"Size limits\") and RFC 1123 Section 6.1.3.5 both specify that each label of a domain name is limited to a maximum of 63 octets (63 ASCII characters), not 64. The 1-octet length prefix in DNS wire format is not one of the label's characters. Therefore, stating \"up to 64 characters\" conflicts with the normative DNS label length limit of 63 octets.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:09:39"
+  }
+]

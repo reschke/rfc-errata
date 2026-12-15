@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Warren Kumari (Ops AD)",
     "update_date": "2019-09-10 16:09:03"
+  },
+  {
+    "errata_id": "9412",
+    "doc-id": "RFC1912",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.1",
+    "orig_text": "Take the `incorrect' serial number and add 2147483647 to it.  If the\r\nnumber exceeds 4294967296, subtract 4294967296.  Load the resulting\r\nnumber.",
+    "correct_text": "Take the `incorrect' serial number and add 2147483647 to it.  If the\r\nnumber equals or exceeds 4294967296, subtract 4294967296.  Load the\r\nresulting number.",
+    "notes": "Per RFC 1035 Section 3.3.13 (and RFC 1982), the SOA SERIAL field is an unsigned 32-bit integer whose valid range is 0 through 4294967295 (2^32 - 1).\r\n\r\nUnder the original wording (\"exceeds 4294967296\"), if the incorrect serial number is 2147483649 (2^31 + 1), adding 2147483647 (2^31 - 1) produces exactly 4294967296 (2^32). Because 4294967296 does not strictly exceed 4294967296, the subtraction is skipped and the procedure instructs the administrator to load 4294967296, which overflows the 32-bit unsigned SERIAL field. Changing \"exceeds\" to \"equals or exceeds\" (i.e., reducing modulo 2^32) produces 0, which is within the valid 32-bit unsigned range and is greater than 2147483649 under RFC 1982 serial number arithmetic.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:09:12"
   }
 ]

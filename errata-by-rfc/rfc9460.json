@@ -43,5 +43,20 @@
     "verifier_id": "",
     "verifier_name": "Mohamed Boucadair (IESG)",
     "update_date": "2026-02-27 11:10:19"
+  },
+  {
+    "errata_id": "9416",
+    "doc-id": "RFC9460",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "2.1",
+    "orig_text": "In presentation format, SvcParamKeys are lowercase alphanumeric\r\nstrings.  Key names contain 1-63 characters from the ranges \"a\"-\"z\",\r\n\"0\"-\"9\", and \"-\".",
+    "correct_text": "In presentation format, SvcParamKeys are strings of lowercase\r\nalphanumeric characters and \"-\".  Key names contain 1-63 characters\r\nfrom the ranges \"a\"-\"z\", \"0\"-\"9\", and \"-\".",
+    "notes": "The opening sentence describes SvcParamKeys as \"lowercase alphanumeric strings\", omitting the hyphen (\"-\"), whereas the immediately following sentence, the ABNF (`SvcParamKey = 1*63(alpha-lc / DIGIT / \"-\")`), and Section 14.3.1 (`The characters in the registered Name field entry MUST be lowercase alphanumeric or \"-\" (Section 2.1).`) all explicitly permit \"-\". Aligning the opening sentence with the ABNF and Section 14.3.1 resolves this editorial inconsistency.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:11:51"
   }
 ]

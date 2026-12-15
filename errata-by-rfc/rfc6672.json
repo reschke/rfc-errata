@@ -43,5 +43,20 @@
     "verifier_id": "",
     "verifier_name": null,
     "update_date": null
+  },
+  {
+    "errata_id": "9415",
+    "doc-id": "RFC6672",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "POLICIES",
+    "orig_text": "There might or might not be a server-synthesized CNAME in the answer\r\nsection; if there is, the CNAME will never be signed.",
+    "correct_text": "There might or might not be a server-synthesized CNAME in the answer\r\nsection; if there is, the CNAME is not expected to be signed (per\r\n[RFC4035], Section 3, authoritative servers SHOULD NOT generate\r\nsignatures for synthesized CNAME RRs).",
+    "notes": "RFC 4035 Section 3 specifies that a security-aware name server synthesizing CNAME RRs from DNAME RRs \"SHOULD NOT generate signatures for the synthesized CNAME RRs\" (not MUST NOT). Consistently, RFC 6672 Section 3.1 states that \"the synthesized CNAME does not have to be signed.\"\r\n\r\nAsserting in Section 5.3.1 that \"the CNAME will never be signed\" overstates the SHOULD NOT recommendation of RFC 4035 as an absolute guarantee and is inconsistent with Section 3.1 of the same document.",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:10:37"
   }
 ]

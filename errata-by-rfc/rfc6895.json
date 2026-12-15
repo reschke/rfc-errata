@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9414",
+    "doc-id": "RFC6895",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "POLICIES",
+    "orig_text": "Its primary purpose is to extend the effective field size of various\r\nDNS fields, including RCODE, label type, OpCode, flag bits, and RDATA\r\nsize.",
+    "correct_text": "Its primary purpose is to extend the effective field size of various\r\nDNS fields, including RCODE, label type, flag bits, and RDATA size.",
+    "notes": "Section 3.1.3 cites [RFC6891] for the OPT pseudo-RR (RRTYPE 41) and lists \"OpCode\" among the DNS fields whose effective size is extended by OPT. However, neither RFC 6891 (Section 6.1.3) nor its predecessor RFC 2671 (Section 4.6) defines any extended OpCode field in the OPT RR: the OPT TTL field carries only EXTENDED-RCODE (8 bits), VERSION (8 bits), DO (1 bit), and Z (15 bits), while CLASS carries the requestor's UDP payload size and RDATA carries EDNS options. Listing OpCode here inaccurately attributes an undefined capability to the OPT RR. (Note: this wording was carried over from RFC 5395 Section 3.1.3, which was obsoleted by RFC 6895.)",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Meihan Zhao",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 21:10:03"
+  }
+]

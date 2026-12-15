@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Brian Haberman",
     "update_date": "2019-09-10 16:09:03"
+  },
+  {
+    "errata_id": "9405",
+    "doc-id": "RFC1027",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "2.1",
+    "orig_text": "Host A keeps the IP-to-network-address mapping found in the reply in a local cache and uses it for later communication with host B.",
+    "correct_text": "Host A keeps the IP-to-hardware-address mapping found in the reply in a local cache and uses it for later communication with host B.",
+    "notes": "ARP maps layer 3 addresses, typically IP addresses, to hardware or physical addresses, typically mac addresses. The term \"IP-to-network-address mapping\" is potentially too ambiguous and is not consistent with the terminology used in RFC 826, which uses the term hardware address when it defines the ar$sha and ar$tha fields in ARP messages.",
+    "submit_date": "2026-12-11",
+    "submitter_name": "Ryan Ballard",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-14 20:47:23"
   }
 ]
