@@ -1,0 +1,47 @@
+[
+  {
+    "errata_id": "9428",
+    "doc-id": "RFC9994",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "7, 5.3, 9.3",
+    "orig_text": "The behavior of a node where a NAS with I2E and HbH scopes is also removed along with popping the forwarding label on a PHP node is outside the scope of this document.",
+    "correct_text": "The behavior of an MNA-incapable node that removes a NAS with I2E or HbH scope along with the forwarding label when performing PHP is outside the scope of this document; an MNA-capable PHP node follows Section 9.3.",
+    "notes": "This simply provides some clarity and differentiates between an MNA-capable and an MNA-incapable node",
+    "submit_date": "2026-12-16",
+    "submitter_name": "Andrew Alston",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 19:04:20"
+  },
+  {
+    "errata_id": "9429",
+    "doc-id": "RFC9994",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "Section 5.2, 4.3",
+    "orig_text": "in a Format C LSE 7 (bits 20-22 and 25-28), and in a Format D LSE 11 (bits 20-22 and 24-31).",
+    "correct_text": "in a Format C LSE 7 (bits 20-22 and 24-27), and in a Format D LSE 11 (bits 20-22 and 24-31).",
+    "notes": "Per Figure 4, bit 28 of a Format C LSE is the U bit and bits 24-27 are the 4-bit Data field.",
+    "submit_date": "2026-12-16",
+    "submitter_name": "Andrew Alston",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 19:04:38"
+  },
+  {
+    "errata_id": "9430",
+    "doc-id": "RFC9994",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "Section 13 2.1, 4.2, 4.3, 6.2",
+    "orig_text": "There are, at most, 14 Format D LSEs per opcode (due to the NASL limit of 15 and the constraint of Format D requiring a Format C LSE), so there are at most 20 + 14 * 30 = 440 bit positions.  The value listed in the Bit Position column is an integer with value between 0-439.",
+    "correct_text": "There are, at most, 7 Format D LSEs per opcode (due to the 3-bit NAL field), so there are at most 20 + 7 * 30 = 230 bit positions. The value listed in the Bit Position column is an integer with value between 0-229.  When opcode 1 is carried in a Format B LSE, Bit Positions 13-19 are not present and Bit Position 20 is the most significant bit of the first Format D LSE that follows it.",
+    "notes": "Sections 4.2 and 4.3 define NAL as a 3-bit count of the Format D LSEs following an opcode LSE; Sections 4.2, 5 and 6.2 allow Format D after Format B. Table 4 (ranges up to 439) would need the same correction.",
+    "submit_date": "2026-12-16",
+    "submitter_name": "Andrew Alston",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 19:07:52"
+  }
+]

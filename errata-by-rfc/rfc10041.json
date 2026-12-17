@@ -28,5 +28,20 @@
     "verifier_id": "",
     "verifier_name": "Gunter Van de Velde",
     "update_date": "2026-11-25 07:18:53"
+  },
+  {
+    "errata_id": "9427",
+    "doc-id": "RFC10041",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "Section 3.1, 3.2",
+    "orig_text": "This document specifies that if the OSPF metric of a link is advertised as LSLinkInfinity (0xffff), it MUST NOT be considered during the associated SPF computation.",
+    "correct_text": "This document specifies that if the OSPF metric of a link is advertised as LSLinkInfinity (0xffff) and the condition of Section 3.2 is met, it MUST NOT be considered during the associated SPF computation.",
+    "notes": "Section 3.2 makes the exclusion conditional on every router in the area advertising the Unreachable Link capability; Section 3.1 states it without that condition.",
+    "submit_date": "2026-12-16",
+    "submitter_name": "Andrew Alston",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 19:04:01"
   }
 ]

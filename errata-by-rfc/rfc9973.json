@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Madison Church",
     "update_date": "2026-12-14 21:13:15"
+  },
+  {
+    "errata_id": "9421",
+    "doc-id": "RFC9973",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.1, 5.3",
+    "orig_text": "Section 5.1:\r\n\r\nAs described in Section 4.2.11 of [RFC9846], the server MUST\r\nvalidate the binder value that corresponds to the selected external\r\nPSK, and if the binder does not validate, the server MUST abort the\r\nhandshake with an \"illegal_parameter\" alert.\r\n\r\nSection 5.3:\r\n\r\nIf the client and the server have different values associated with\r\nthe selected external PSK identifier, then the client and the server\r\nwill compute different values for every entry in the key schedule,\r\nwhich will lead to the client aborting the handshake with a\r\n\"decrypt_error\" alert.",
+    "correct_text": "Section 5.1:\r\n\r\nAs described in Section 4.2.11 of [RFC9846], the server MUST \r\nvalidate the binder value that corresponds to the selected external \r\nPSK, and if the binder does not validate, the server MUST abort the \r\nhandshake with an \"decrypt_error\" alert.\r\n\r\nSection 5.3: Remove the second paragraph.",
+    "notes": "5.1: RFC9846 explicitly mentions decrypt_error if PSK validation fails.\r\n5.3: A mismatch between the external PSK values is already detected during the mandatory server-side binder validation specified in Section 5.1. Any subsequent cryptographic failure is not specific to the mechanism defined in RFC 9973 and is already covered by RFC 9846. Therefore, the second paragraph can be omitted.",
+    "submit_date": "2026-12-15",
+    "submitter_name": "David Stromberger",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 18:59:22"
   }
 ]

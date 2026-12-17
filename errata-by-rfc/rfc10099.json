@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9431",
+    "doc-id": "RFC10099",
+    "errata_status_code": "Verified",
+    "errata_type_code": "Technical",
+    "section": "B.1",
+    "orig_text": ".       \r\n        </subtree-filter>\r\n        <with-immutability/>\r\n      </get-data>",
+    "correct_text": ".\r\n        </subtree-filter>\r\n        <with-immutability\r\n          xmlns=\"urn:ietf:params:xml:ns:yang:ietf-immutable-annotation\"/>\r\n      </get-data>",
+    "notes": "In Figure 2, the <with-immutability> element has no namespace declaration, so it inherits the \"ietf-netconf-nmda\" namespace from <get-data>. However, the leaf is defined in the \"ietf-immutable-annotation\" module (Section 9), by an augment of the <get-data> input. Section 7.17.2 of RFC 7950 requires data nodes defined in an augment to be encoded in the XML namespace of the module where the augment is specified.\r\n\r\nAs written, the request is not valid: yanglint reports that \"with-immutability\" is not a child of \"get-data\". With the correction, it validates.\r\n\r\nNote from RFC Editor: The initial period in the Original/Corrected text was included by the original reporter to preserve formatting/indentation. An issue has been filed.\r\n\r\nVerifier's Note: \r\n\r\n   The \"with-immutability\" leaf is defined in an augment of\r\n   /ncds:get-data/ncds:input in module ietf-immutable-annotation\r\n   (Section 9). Per RFC 7950 Section 7.17.2, data nodes defined in an\r\n   augment are encoded in the XML namespace of the module where the\r\n   augment is specified. In Figure 2, <with-immutability/> inherits the\r\n   ietf-netconf-nmda namespace from <get-data>, so it needs an\r\n   explicit xmlns=\"urn:ietf:params:xml:ns:yang:ietf-immutable-annotation\".",
+    "submit_date": "2026-12-14",
+    "submitter_name": "Paul Aitken",
+    "verifier_id": "",
+    "verifier_name": "Mahesh Jethanandani",
+    "update_date": "2026-12-17 00:47:03"
+  }
+]

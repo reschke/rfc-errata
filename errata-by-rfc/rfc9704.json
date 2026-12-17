@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Éric Vyncke",
     "update_date": "2025-10-02 08:47:19"
+  },
+  {
+    "errata_id": "9420",
+    "doc-id": "RFC9704",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.2.1",
+    "orig_text": "In DHCPv4 [RFC2131], the mechanism for splitting long options as described in Section 8 of [RFC3396] MUST be used if the Authentication option exceeds the maximum DHCPv4 option size of 255 octets.",
+    "correct_text": "In DHCPv4 [RFC2131], the mechanism for splitting long options as described in Section 8 of [RFC3396] MUST be used if the Authentication option exceeds the maximum DHCPv4 option size of 255 octets. In DHCPv6, a message can contain only one Authentication option (Section 20.2 of [RFC8415]), so it can carry only one claim and no reconfigure key alongside it; networks that need more can use Provisioning Domains (Section 5.2.2).",
+    "notes": "Section 5 allows several claims, but Section 20.2 of RFC 8415 (kept in RFC 9915) says \"Any DHCP message MUST NOT include more than one Authentication option.\" A server that sends two claims breaks that rule, and current odhcp6c discards such a Reply. A claim also takes the place of the reconfigure key, which RKAP sends in an Authentication option (Section 20.4.2 of RFC 8415). The correction only states the limit; if a different encoding for several claims is preferred, this can be held for a document update.",
+    "submit_date": "2026-12-15",
+    "submitter_name": "Ziyue Dang",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 18:58:40"
   }
 ]

@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Lars Eggert",
     "update_date": "2019-09-10 16:09:03"
+  },
+  {
+    "errata_id": "9419",
+    "doc-id": "RFC6742",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "2.3.2.",
+    "orig_text": "- The Locator64 field MUST be represented using the same syntax used\r\n   for AAAA records (i.e., groups of 4 hexadecimal digits separated by\r\n   colons).  However, the 'compressed' display format (e.g., using\r\n   \"::\") that is specified in RFC 4291, Section 2.2 (2), MUST NOT be\r\n   used.  This is done to avoid confusion with a 128-bit IPv6 address,\r\n   since the Locator64 is a 64-bit value, while the IPv6 address is a\r\n   128-bit value.",
+    "correct_text": "TBD",
+    "notes": "AAAA records do not require zero padding of the groups of 4 hexadecimal digits.  There are multiple implementations that disagree as to whether leading zeros are required or not resulting in records emitted by one implementation not being readable by the other.\r\n\r\nThere is a similar issue with section 2.1.2.  NID RR Presentation Format as well.\r\n\r\n   The presentation of the format of the RDATA portion is as follows:\r\n\r\n   - The Preference field MUST be represented as a 16-bit unsigned\r\n     decimal integer.\r\n\r\n   - The NodeID field MUST be represented using the same syntax (i.e.,\r\n     groups of 4 hexadecimal digits, with each group separated by a\r\n     colon) that is already used for DNS AAAA records (and also used for\r\n     IPv6 interface IDs).\r\n\r\n   - The NodeID value MUST NOT be in the 'compressed' format (e.g.,\r\n     using \"::\") that is defined in RFC 4291, Section 2.2 (2).  This\r\n     restriction exists to avoid confusion with 128-bit IPv6 addresses,\r\n     because the NID is a 64-bit field.",
+    "submit_date": "2026-12-15",
+    "submitter_name": "Mark Andrews",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-16 18:57:03"
   }
 ]
