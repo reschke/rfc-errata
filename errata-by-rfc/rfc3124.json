@@ -13,5 +13,20 @@
     "verifier_id": "",
     "verifier_name": "Martin Duke",
     "update_date": "2024-03-05 23:18:13"
+  },
+  {
+    "errata_id": "9433",
+    "doc-id": "RFC3124",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.2",
+    "orig_text": "The CM MUST implement a cm_query(i32 cm_streamid, u64* rate, u32*\r\nsrtt, u32* rttdev) to allow an application to query the current CM\r\nstate.",
+    "correct_text": "The CM MUST implement a cm_query(i32 cm_streamid, i64* rate, i32*\r\nsrtt, i32* rttdev) to allow an application to query the current CM\r\nstate.",
+    "notes": "Section 3.2 specifies that when the CM lacks valid estimates for a macroflow, it writes negative values to rate, srtt, and rttdev. The unsigned integers in the cm_query() declaration cannot represent negative values. A caller that tests these outputs for values below zero would therefore fail to detect unavailable estimates.\r\n\r\nSection 3.4 already declares these outputs as pointers to signed integers. The audio server in Section 5.1.3 ignores negative estimates at startup. The correction matches Section 3.4 and preserves the width of each integer.",
+    "submit_date": "2026-12-17",
+    "submitter_name": "Dongjae Lee",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-17 21:27:22"
   }
 ]

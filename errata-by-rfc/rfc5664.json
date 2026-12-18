@@ -2,52 +2,52 @@
   {
     "errata_id": "2017",
     "doc-id": "RFC5664",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "5.4.2",
-    "orig_text": "N = L / (W-P * stripe_unit)\r\nL' = N * (W * stripe_unit) +\r\n    (L % (W-P * stripe_unit))\r\n",
-    "correct_text": "N = L / ((W-P) * stripe_unit)\r\nL' = N * (W * stripe_unit) +\r\n    (L % ((W-P) * stripe_unit))\r\n",
+    "orig_text": "N = L / (W-P * stripe_unit)\r\nL' = N * (W * stripe_unit) +\r\n    (L % (W-P * stripe_unit))",
+    "correct_text": "N = L / ((W-P) * stripe_unit)\r\nL' = N * (W * stripe_unit) +\r\n    (L % ((W-P) * stripe_unit))",
     "notes": "Missing parenthesis around lower precedence expression",
     "submit_date": "2010-01-26",
     "submitter_name": "Benny Halevy",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2019-09-10 16:09:03"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-17 13:26:13"
   },
   {
     "errata_id": "2018",
     "doc-id": "RFC5664",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "5.4.3",
-    "orig_text": "N = L / (W-1 * stripe_unit)\r\n",
-    "correct_text": "N = L / ((W-1) * stripe_unit)\r\n",
-    "notes": "Missing parenthesis around lower precedence expression",
+    "orig_text": "N = L / (W-1 * stripe_unit)",
+    "correct_text": "N = L / ((W-1) * stripe_unit)",
+    "notes": "Missing parenthesis around lower precedence expression.\r\n\r\nErratum 9432 propose to remove the final increment of C' in Section 5.4.3, which contradicts the RAID5 layout illustrated in the same section. With the corrections in 2018 and 9432 applied, the equations reproduce the illustration. Neither correction is sufficient without the other.",
     "submit_date": "2010-01-26",
     "submitter_name": "Benny Halevy",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2019-09-10 16:09:03"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-17 13:27:56"
   },
   {
     "errata_id": "2019",
     "doc-id": "RFC5664",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Editorial",
     "section": "5.4.4",
-    "orig_text": "The equations given above for embedded parity can be used to\r\nmap a file offset to the correct component object by setting the\r\nnumber of parity components to 2 instead of 1 for RAID4 or RAID5.\r\n",
-    "correct_text": "The equations given above for embedded parity can be used to\r\nmap a file offset to the correct component object by setting the\r\nnumber of parity components to 2 instead of 1 for RAID5.\r\n",
-    "notes": "Clarify that the RAID_PQ algorithm extends the rotated parity scheme as specified for RAID_5.",
+    "orig_text": "The equations given above for embedded parity can be used to\r\nmap a file offset to the correct component object by setting the\r\nnumber of parity components to 2 instead of 1 for RAID4 or RAID5.",
+    "correct_text": "The equations given above for embedded parity can be used to\r\nmap a file offset to the correct component object by setting the\r\nnumber of parity components to 2 instead of 1 for RAID5.",
+    "notes": "Clarify that the RAID_PQ algorithm extends the rotated parity scheme as specified for RAID_5.\r\n\r\nBenny Halevy, the submitter and an author of RFC 5664, posted equations to the nfsv4 mailing list on 4 September 2011 in which PNFS_OSD_RAID_PQ rotates parity (Message-ID: <4E62F351.7030802@tonian.com>). The corrected text is not sufficient to implement that rotation. Section 5.4.4 still places P and Q in \"the last two component objects\", and the equations in Section 5.4.3 do not have a parameter for the number of parity components. A future update of RFC 5664 should consider the 2011 equations.",
     "submit_date": "2010-01-26",
     "submitter_name": "Benny Halevy",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2019-09-10 16:09:03"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-17 13:28:58"
   },
   {
     "errata_id": "9432",
     "doc-id": "RFC5664",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Technical",
     "section": "5.4.3",
     "orig_text": "To compute the component object C, first compute the offset that\r\naccounts for parity L' and use that to compute C.  Then rotate C to\r\nget C'.  Finally, increase C' by one if the parity information comes\r\nat or before C' within that stripe.  The following equations\r\nillustrate this by computing I, which is the index of the component\r\nthat contains parity for a given stripe.\r\n\r\n[...]\r\n\r\nC' = (C - (N%W)) % W\r\nI = W - (N%W) - 1\r\nif (C' <= I) {\r\n  C'++\r\n}",
@@ -56,7 +56,7 @@
     "submit_date": "2026-12-16",
     "submitter_name": "Chuck Lever",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-16 20:17:06"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-17 13:28:20"
   }
 ]
