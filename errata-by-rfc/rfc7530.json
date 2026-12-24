@@ -32,32 +32,32 @@
   {
     "errata_id": "4639",
     "doc-id": "RFC7530",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "5.9",
     "orig_text": "To provide a greater degree of compatibility with NFSv3, which\r\nidentified users and groups by 32-bit unsigned user identifiers and\r\ngroup identifiers, owner and group strings that consist of ASCII-\r\nencoded decimal numeric values with no leading zeros can be given a\r\nspecial interpretation by clients and servers that choose to provide\r\nsuch support.",
     "correct_text": "To provide a greater degree of compatibility with NFSv3, which\r\nidentified users and groups by 32-bit unsigned user identifiers and\r\ngroup identifiers, owner and group strings that consist of UTF-8\r\nencoded decimal numeric values with no leading zeros can be given a\r\nspecial interpretation by clients and servers that choose to provide\r\nsuch support.",
-    "notes": "The start of section 5.9 says:\r\n\r\nThe RECOMMENDED attributes \"owner\" and \"owner_group\" (and also users\r\nand groups used as values of the who field within nfs4ace structures\r\nused in the acl attribute) are represented in the form of UTF-8\r\nstrings.\r\n\r\nI believe in the case of the digits 0-9 the ASCII encoding is the same as the UTF-8 encoding but it may cause possible confusion by not maintaining consistency.",
+    "notes": "The decimal digits have the same encoding in ASCII and UTF-8. The existing text is therefore consistent with the statement in Section 5.9 that owner and owner_group are UTF-8 strings. The corrected text is less precise, because Unicode assigns decimal digits aew outside the ASCII range.",
     "submit_date": "2016-03-16",
     "submitter_name": "Stephen Butler",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2019-09-10 16:09:03"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-23 20:31:16"
   },
   {
     "errata_id": "4742",
     "doc-id": "RFC7530",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "section-6.2.",
     "orig_text": "https://tools.ietf.org/html/rfc7530#section-6.2.1\r\n\r\n   The client can use the OPEN or ACCESS\r\n   operations to check access without modifying or reading data or\r\n   metadata.",
-    "correct_text": "   The client can use the OPEN or ACCESS\r\n   operations to check access without modifying or reading data.",
-    "notes": "Whenever client does OPEN/ACCESS call, there is an inadvertent change in the Last Access time of the file. Hence we think that the Metadata is modified due to OPEN/ACCESS call.  Hence the Suggestion is to change the text as above.",
+    "correct_text": "The client can use the OPEN or ACCESS\r\n   operations to check access without modifying or reading data.",
+    "notes": "RFC 7530 does not require OPEN or ACCESS to update time_access. The proposed text removes the point of the sentence. Section 6.2.1 describes the acl attribute, and the sentence tells a client that OPEN or ACCESS can check access without the client reading the ACL. The ACL is metadata. David Noveck, an editor of RFC 7530, replied on the nfsv4 list the day the erratum was filed that \"The suggested correction should not be applied\", for the same two reasons. The thread has no other replies.\r\n\r\nSection 5.8.2.33 of RFC 7530 defines time_access in terms of READ and leaves other updates to the server's operating environment. An update of time_access by OPEN or ACCESS is implementation behavior. The corrected text removes \"or metadata\", but the sentence describes checking access without reading the ACL, and the ACL is metadata. See https://mailarchive.ietf.org/arch/msg/nfsv4/YBhH3-8sPng5IluWzX7kbF_CDEc",
     "submit_date": "2016-07-15",
     "submitter_name": "Manju Karthik",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2019-09-10 16:09:03"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-23 20:33:39"
   },
   {
     "errata_id": "4828",
