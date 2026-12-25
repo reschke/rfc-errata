@@ -2,32 +2,32 @@
   {
     "errata_id": "6382",
     "doc-id": "RFC4506",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Held for Document Update",
     "errata_type_code": "Technical",
     "section": "6.3",
-    "orig_text": "      declaration:\r\n           type-specifier identifier\r\n         | type-specifier identifier \"[\" value \"]\"\r\n         | type-specifier identifier \"<\" [ value ] \">\"\r\n         | \"opaque\" identifier \"[\" value \"]\"\r\n         | \"opaque\" identifier \"<\" [ value ] \">\"\r\n         | \"string\" identifier \"<\" [ value ] \">\"\r\n         | type-specifier \"*\" identifier\r\n         | \"void\"\r\n\r\n[...]\r\n\r\n      struct-body:\r\n         \"{\"\r\n            ( declaration \";\" )\r\n            ( declaration \";\" )*\r\n         \"}\"\r\n\r\n[...]\r\n\r\n      type-def:\r\n           \"typedef\" declaration \";\"\r\n         | \"enum\" identifier enum-body \";\"\r\n         | \"struct\" identifier struct-body \";\"\r\n         | \"union\" identifier union-body \";\"",
+    "orig_text": "declaration:\r\n           type-specifier identifier\r\n         | type-specifier identifier \"[\" value \"]\"\r\n         | type-specifier identifier \"<\" [ value ] \">\"\r\n         | \"opaque\" identifier \"[\" value \"]\"\r\n         | \"opaque\" identifier \"<\" [ value ] \">\"\r\n         | \"string\" identifier \"<\" [ value ] \">\"\r\n         | type-specifier \"*\" identifier\r\n         | \"void\"\r\n\r\n[...]\r\n\r\n      struct-body:\r\n         \"{\"\r\n            ( declaration \";\" )\r\n            ( declaration \";\" )*\r\n         \"}\"\r\n\r\n[...]\r\n\r\n      type-def:\r\n           \"typedef\" declaration \";\"\r\n         | \"enum\" identifier enum-body \";\"\r\n         | \"struct\" identifier struct-body \";\"\r\n         | \"union\" identifier union-body \";\"",
     "correct_text": "None",
-    "notes": "This grammar permits statements like:\r\n\r\ntypedef void;\r\nstruct foo { void; };\r\n\r\nrpcgen doesn't allow this, failing with the following error message:\r\n\r\nvoids allowed only inside union and program definitions with one argument",
+    "notes": "RFC 4506, Section 6.3. The grammar accepts \"typedef void;\" and \"struct foo { void; };\" as the report describes. The reported errata does not offer corrected text. \r\n\r\nThis grammar permits statements like:\r\n\r\ntypedef void;\r\nstruct foo { void; };\r\n\r\nrpcgen doesn't allow this, failing with the following error message:\r\n\r\nvoids allowed only inside union and program definitions with one argument",
     "submit_date": "2021-01-08",
     "submitter_name": "Ed Schouten",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-24 11:21:30"
   },
   {
     "errata_id": "7101",
     "doc-id": "RFC4506",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "4.3",
     "orig_text": "Enumerations have the same representation as signed integers.\r\nEnumerations are handy for describing subsets of the integers.\r\nEnumerated data is declared as follows:\r\n\r\n    enum { name-identifier = constant, ... } identifier;\r\n\r\nFor example, the three colors red, yellow, and blue could be\r\ndescribed by an enumerated type:\r\n\r\n    enum { RED = 2, YELLOW = 3, BLUE = 5 } colors;",
-    "correct_text": "...\r\n\r\n    enum identifier { name-identifier = constant, ... } ;\r\n         ^^^^^^^^^^\r\n\r\n...\r\n\r\n    enum colors { RED = 2, YELLOW = 3, BLUE = 5 } ;\r\n         ^^^^^^ ",
-    "notes": "The grammar for this definition, as specified in 6.3, is:\r\n\r\n    type-def:\r\n           \"typedef\" declaration \";\"\r\n         | \"enum\" identifier enum-body \";\"\r\n         | \"struct\" identifier struct-body \";\"\r\n         | \"union\" identifier union-body \";\"\r\n\r\nIt is unclear whether the original intent was for identifies to precede or succeed the definition bodies. The example in section 7 shows: enum filekind { ... }\r\n\r\nAnd several RFCs which depend on 4506 have also followed that pattern, such as this example from RFC 5531, section 8.2: enum auth_flavor { ... }",
+    "correct_text": "...\r\n\r\n    enum identifier { name-identifier = constant, ... } ;\r\n         ^^^^^^^^^^\r\n\r\n...\r\n\r\n    enum colors { RED = 2, YELLOW = 3, BLUE = 5 } ;\r\n         ^^^^^^",
+    "notes": "RFC 4506, Section 4.3. \"enum { ... } identifier;\" is a declaration under the Section 6.3 grammar, and Section 4 describes each type by its declaration. The form the report proposes is the type-def.",
     "submit_date": "2022-08-21",
     "submitter_name": "Dylan Allbee",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2022-08-22 21:38:05"
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-24 11:16:33"
   },
   {
     "errata_id": "76",

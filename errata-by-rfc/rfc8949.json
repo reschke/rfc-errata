@@ -43,5 +43,35 @@
     "verifier_id": "",
     "verifier_name": null,
     "update_date": "2026-12-14 21:06:59"
+  },
+  {
+    "errata_id": "9435",
+    "doc-id": "RFC8949",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.6.1",
+    "orig_text": "Paragraph 2, sentence 1:\r\n\r\n   At the generic data model level, numerically equivalent integer and\r\n   floating-point values are distinct from each other, as they are from\r\n   the various big numbers (Tags 2 to 5).\r\n\r\nParagraph 3: (n/a; a new paragraph is added after it)",
+    "correct_text": "Paragraph 2, sentence 1:\r\n\r\n   At the generic data model level, numerically equivalent integer and\r\n   floating-point values are distinct from each other, as they are from\r\n   decimal fractions and bigfloats (Tags 4 and 5).\r\n\r\nNew paragraph after paragraph 3:\r\n\r\n   In every data model that has bignums (Tags 2 and 3), a bignum is an\r\n   integer (Section 3.4.3), not a tagged value, even though it is\r\n   encoded with a tag.  The rules in this section for tagged values\r\n   therefore do not apply to bignums.  A bignum and an integer with the\r\n   same value are the same key, as are bignums that differ only in\r\n   leading zero bytes.  For example, the keys 0x05, 0xc24105, and\r\n   0xc2420005 are duplicates.  A generic decoder that does not process\r\n   tags 2 and 3 cannot detect these duplicates.  The application then\r\n   checks for them, as described in the last paragraph of this section.",
+    "notes": "This erratum makes map key equivalence align with the single integer\r\nnumber space of CBOR data models.  The previous text was partially\r\naligned and partially in conflict.  Paragraph 2 says integers are\r\ndistinct from bignums, while Section 3.4.3 makes a bignum equal to the\r\ninteger with the same value.  Rather than editing each statement about\r\ntagged values, the new paragraph says once that a bignum is an integer,\r\nnot a tagged value, so those statements no longer apply to bignums.\r\n\r\nNow, in every data model that has bignums and regardless of\r\nserialization, {5: \"a\", 2(h'05'): \"b\"} is invalid because its two keys\r\nare duplicates.  A library that checks for duplicate map keys but does\r\nnot fully support tags 2 and 3 should document this, so that the\r\napplication can complete the check.  This also matches map objects in\r\nlanguages such as Python and Ruby, where an integer is the same key\r\nwhatever its size.  This erratum goes with the errata on\r\nSections 2 and 2.1 and on Section 3.4.3.",
+    "submit_date": "2026-12-19",
+    "submitter_name": "Laurence Lundblade",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:34:54"
+  },
+  {
+    "errata_id": "9436",
+    "doc-id": "RFC8949",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "3.4.3",
+    "orig_text": "Paragraph 2, sentence 5:\r\n\r\n   The preferred serialization of the byte string is to leave out any\r\n   leading zeroes (note that this means the preferred serialization for\r\n   n = 0 is the empty byte string, but see below).",
+    "correct_text": "Paragraph 2, sentence 5:\r\n\r\n   The preferred serialization of the byte string is to leave out any\r\n   leading zeroes.  An empty byte string represents n = 0, so 0xc240 is\r\n   the integer 0 and 0xc340 is the integer -1.  Preferred serialization\r\n   never uses these forms, because it encodes 0 and -1 with\r\n   major types 0 and 1 (see below), but an empty byte string is allowed\r\n   in non-preferred serialization.",
+    "notes": "Section 3.4.3 implies, but never states, what an empty byte string\r\nmeans or that it is allowed in non-preferred serialization.  Its two\r\nparenthetical notes also read as contradictory: one says the\r\nempty byte string is the preferred serialization for n = 0, and the\r\nother says the empty string never occurs in preferred serialization.\r\n\r\nPublishing this erratum allows lots of text about empty byte string bignums\r\nin draft-ietf-cbor-serialization to be removed.",
+    "submit_date": "2026-12-19",
+    "submitter_name": "Laurence Lundblade",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:35:05"
   }
 ]

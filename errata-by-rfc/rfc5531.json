@@ -32,16 +32,16 @@
   {
     "errata_id": "6255",
     "doc-id": "RFC5531",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Verified",
     "errata_type_code": "Editorial",
     "section": "9",
-    "orig_text": "         union reply_body switch (reply_stat stat) {\r\n         case MSG_ACCEPTED:\r\n            accepted_reply areply;\r\n         case MSG_DENIED:\r\n            rejected_reply rreply;\r\n         } reply;",
-    "correct_text": "         union reply_body switch (reply_stat stat) {\r\n         case MSG_ACCEPTED:\r\n            accepted_reply areply;\r\n         case MSG_DENIED:\r\n            rejected_reply rreply;\r\n         };",
-    "notes": "The XDR grammar doesn't allow stating this:\r\n\r\nunion type_name switch (...) { ...} member_name;\r\n\r\nYou only have these two forms:\r\n\r\nunion type_name switch (...) { ...};\r\nunion switch (...) { ...} member_name;",
+    "orig_text": "union reply_body switch (reply_stat stat) {\r\n         case MSG_ACCEPTED:\r\n            accepted_reply areply;\r\n         case MSG_DENIED:\r\n            rejected_reply rreply;\r\n         } reply;",
+    "correct_text": "union reply_body switch (reply_stat stat) {\r\n         case MSG_ACCEPTED:\r\n            accepted_reply areply;\r\n         case MSG_DENIED:\r\n            rejected_reply rreply;\r\n         };",
+    "notes": "The XDR grammar doesn't allow stating this: union type_name switch (...) { ...} member_name;\r\n\r\nThese only have these two forms:\r\nunion type_name switch (...) { ...};\r\nunion switch (...) { ...} member_name;\r\n\r\nRFC 5531, Section 9. The definition \"union reply_body switch (...) {...} reply;\" does not match the XDR grammar in RFC 4506 Section 6.3, where a union type-def does not take a trailing  identifier. This erratum removes \"reply\".",
     "submit_date": "2020-08-12",
     "submitter_name": "Ed Schouten",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": null
+    "verifier_name": "Gorry Fairhurst",
+    "update_date": "2026-12-24 11:41:40"
   }
 ]

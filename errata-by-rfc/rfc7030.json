@@ -118,5 +118,35 @@
     "verifier_id": "",
     "verifier_name": "RFC Editor",
     "update_date": "2025-04-30 15:01:16"
+  },
+  {
+    "errata_id": "9439",
+    "doc-id": "RFC7030",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "4.2.1",
+    "orig_text": "If the EST client authenticated using a previously installed\r\ncertificate issued by a third-party CA (see Section 2.2.1), the\r\nclient MAY include the ChangeSubjectName attribute, as defined in\r\n[RFC6402], in the CSR to request that the subjectName and\r\nSubjectAltName be changed in the new certificate.",
+    "correct_text": "If the EST client authenticated using a previously installed\r\ncertificate (see Section 2.2.1), the subjectName and SubjectAltName \r\nin the CSR MUST match the subjectName and SubjectAltName\r\nof the certificate used for EST client authentication.  \r\n\r\nIf the subjectName or SubjectAltName for the requested certificate is \r\nintended to be different as the subjectName or SubjectAltName in the \r\ncertificate used for EST client authentication, the client MUST include \r\nthe ChangeSubjectName attribute in the CSR to request the change of \r\nthese values as defined in RFC 10002.",
+    "notes": "Misleading formulations may lead to different implementations:\r\n\r\nSimple enroll should not be restricted to client authentication based on a 3rd party certificate. This is typically the case when an IDevID is used to request a certificate for a new administrative domain. In case an operator decides to use one distinct certificate for EST to manage further client certificates, simple enroll should also be usable. The last paragraph in section 4.2.1 points to this opportunity, but t can be misinterpreted with the text above.\r\n\r\nThe approach can be misunderstood regarding the MAY formulation to include the ChangeSubjectName. It is often interpreted as optional in the general case  (even if the referenced RFC 6402 describes the boundary condition with a matching subjectName). Interpreting it for the general case likely leads to implementations not supporting it at all. Therefore, text is proposed to clarify the conditions when to use the ChangeSubjectName more explicitly.",
+    "submit_date": "2026-12-22",
+    "submitter_name": "Andreas Guettinger",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:37:05"
+  },
+  {
+    "errata_id": "9440",
+    "doc-id": "RFC7030",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "4.2.2",
+    "orig_text": "A certificate request employs the same format as the \"simpleenroll\"\r\nrequest, using the same HTTP content-type.  The request Subject field\r\nand SubjectAltName extension MUST be identical to the corresponding\r\nfields in the certificate being renewed/rekeyed.  The\r\nChangeSubjectName attribute, as defined in [RFC6402], MAY be included\r\nin the CSR to request that these fields be changed in the new\r\ncertificate.",
+    "correct_text": "Implementation Note:\r\nThe certificate being renewed or rekeyed is not necessarily the certificate\r\nused for EST client authentication. In particular, the requirements concerning\r\nthe Subject and SubjectAltName in this section apply to the certificate being\r\nrenewed or rekeyed and do not imply any requirement for these fields to\r\nmatch those of the certificate used for EST client authentication.",
+    "notes": "Potential for misinterpretation, leading to different implementations:\r\n\r\nThe text can be interpreted in a way that the certificate to be renewed is used to authenticate the simple re-enroll. But this would likely result in the same procedure as the simpleenroll\r\n\r\nAs the text does not relate specifically to a certificate used for EST client authentication, it could also be interpreted that the verification of the subjectName field is done by the CA based on information about stored issued certificates. If this is the intend, an implementation note would be helpful to clarify the intent.",
+    "submit_date": "2026-12-22",
+    "submitter_name": "Andreas Guettinger",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:38:08"
   }
 ]

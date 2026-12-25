@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9434",
+    "doc-id": "RFC6986",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "9",
+    "orig_text": "3.1.  m := 0^511-|M|||l||M",
+    "correct_text": "3.1.  m := 0^(511-|M|) || 1 || M",
+    "notes": "The original formula contains two typographical errors. The lowercase letter \"l\" should be the digit \"1\", representing a single bit with the value 1. Additionally, parentheses are missing around the exponent (511 - |M|), making the intended order of operations ambiguous.",
+    "submit_date": "2026-12-18",
+    "submitter_name": "Timur Aminev",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:34:30"
+  }
+]

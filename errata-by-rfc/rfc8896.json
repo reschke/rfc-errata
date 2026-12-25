@@ -1,0 +1,17 @@
+[
+  {
+    "errata_id": "9441",
+    "doc-id": "RFC8896",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "5.2.4",
+    "orig_text": "Content-Length: 390\r\n   Content-Type: application/alto-endpointcostparams+json\r\n   Accept: application/alto-endpointcost+json,\r\n           application/alto-error+json\r\n\r\n   {\r\n     \"cost-type\" : {},\r\n     \"multi-cost-types\" : [\r\n\r\n   [...]\r\n\r\n   HTTP/1.1 200 OK\r\n   Content-Length: 2165\r\n   Content-Type: application/alto-endpointcost+json\r\n\r\n   {\r\n     \"meta\" : {\r\n       \"multi-cost-types\" : [",
+    "correct_text": "Content-Length: 370\r\n   Content-Type: application/alto-endpointcostparams+json\r\n   Accept: application/alto-endpointcost+json,\r\n           application/alto-error+json\r\n\r\n   {\r\n     \"multi-cost-types\" : [\r\n\r\n   [...]\r\n\r\n   HTTP/1.1 200 OK\r\n   Content-Length: 2187\r\n   Content-Type: application/alto-endpointcost+json\r\n\r\n   {\r\n     \"meta\" : {\r\n       \"cost-type\" : {},\r\n       \"multi-cost-types\" : [",
+    "notes": "Section 5.2.1 requires the client to specify either \"cost-type\" or \"multi-cost-types\" and forbids sending both. The example requests two metrics, so the request uses \"multi-cost-types\".\r\n\r\nSection 5.2.2 requires the response metadata to include both \"multi-cost-types\" and an empty \"cost-type\" object for backwards compatibility.\r\n\r\nMoving the field removes 20 octets from the request and adds 22 to the response because the field is indented two spaces further inside \"meta\". The lengths use the JSON bodies in the RFC XML, including the final line feed in each body.",
+    "submit_date": "2026-12-22",
+    "submitter_name": "Christian Sagstetter",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:38:38"
+  }
+]

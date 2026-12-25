@@ -13,5 +13,50 @@
     "verifier_id": "",
     "verifier_name": "Deb Cooley",
     "update_date": "2025-12-28 15:44:28"
+  },
+  {
+    "errata_id": "9442",
+    "doc-id": "RFC9635",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "7.3.3",
+    "orig_text": "(In the JSON object, printed twice:)\r\n         }\r\n         \"display\": {\r\n           \"name\": \"My Client Display Name\",\r\n           \"uri\": \"https://client.foo/\"\r\n         },\r\n       }\r\n\r\n   PGiVuOZUcN1tRtUS6tx2b4cBgw9mPgXG3IPB3wY7ctc\r\n\r\n   Content-Length: 983\r\n   Detached-JWS: eyJhbGciOiJSUzI1NiIsImNyZWF0ZWQiOjE2MTg4ODQ0NzUsImh0b\\\r\n     SI6IlBPU1QiLCJraWQiOiJnbmFwLXJzYSIsInR5cCI6ImduYXAtYmluZGluZytqd3\\\r\n     NkIiwidXJpIjoiaHR0cHM6Ly9zZXJ2ZXIuZXhhbXBsZS5jb20vZ25hcCJ9.PGiVuO\\\r\n     ZUcN1tRtUS6tx2b4cBgw9mPgXG3IPB3wY7ctc.fUq-SV-A1iFN2MwCRW_yolVtT2_\\\r\n     TZA2h5YeXUoi5F2Q2iToC0Tc4drYFOSHIX68knd68RUA7yHqCVP-ZQEd6aL32H69e\\\r\n     9zuMiw6O_s4TBKB3vDOvwrhYtDH6fX2hP70cQoO-47OwbqP-ifkrvI3hVgMX9TfjV\\\r\n     eKNwnhoNnw3vbu7SNKeqJEbbwZfpESaGepS52xNBlDNMYBQQXxM9OqKJaXffzLFEl\\\r\n     -Xe0UnfolVtBraz3aPrPy1C6a4uT7wLda3PaTOVtgysxzii3oJWpuz0WP5kRujzDF\\\r\n     wX_EOzW0jsjCSkL-PXaKSpZgEjNjKDMg9irSxUISt1C1T6q3SzRgfuQ",
+    "correct_text": "(In the JSON object, printed twice:)\r\n         },\r\n         \"display\": {\r\n           \"name\": \"My Client Display Name\",\r\n           \"uri\": \"https://client.foo/\"\r\n         }\r\n       }\r\n\r\n   Maph5DHPgHIx60C6nZqWHVgEFBYSkVyHB1CvBQ61vBY\r\n\r\n   Content-Length: 983\r\n   Detached-JWS: eyJhbGciOiJSUzI1NiIsImNyZWF0ZWQiOjE2MTg4ODQ0NzUsImh0bS\\\r\n     I6IlBPU1QiLCJraWQiOiJnbmFwLXJzYSIsInR5cCI6ImduYXAtYmluZGluZy1qd3Nk\\\r\n     IiwidXJpIjoiaHR0cHM6Ly9zZXJ2ZXIuZXhhbXBsZS5jb20vZ25hcCJ9.Maph5DHPg\\\r\n     HIx60C6nZqWHVgEFBYSkVyHB1CvBQ61vBY.O9w5DeJ7L2fdBr5gFdZFmlb88mcXx8N\\\r\n     sKWy2FJ9NnZa753d7FY9anSC46MVlXOKugxuYM48SLXSCrIhpsp6xf76yVIwLALwJz\\\r\n     Hk7QPxPfDbUZIFFYdhxVCbyvvNmQx52SeAE_UTuIo31n6nM8_LJxmsuYixv8MC1P2h\\\r\n     yusLHZWBzBjiSEcPzDCJ56LDvs2ETCQeH0Dj3ly4ShP9DipMrscZiYbAuvW-STLqPn\\\r\n     w8br7eRkJRuL4hZI7FVFEabJpPedhW0RIhk9fzscspodJ0cz4W9Nk3lLkn-YTNc6YG\\\r\n     flldXlT0qvB5Q69nKGP0fdTGifAzrYylaYfHcBgtaefD0mg",
+    "notes": "The encoded header says typ \"gnap-binding+jwsd\"; the text requires \"gnap-binding-jwsd\". The hash covers an older body. Values regenerated with a co-author's published test key. First reported in ietf-wg-gnap/gnap-core-protocol issue 537.",
+    "submit_date": "2026-12-23",
+    "submitter_name": "Brad Yuan",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:39:02"
+  },
+  {
+    "errata_id": "9443",
+    "doc-id": "RFC9635",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "7.3.4",
+    "orig_text": "(In the JSON object:)\r\n         }\r\n         \"display\": {\r\n           \"name\": \"My Client Display Name\",\r\n           \"uri\": \"https://client.foo/\"\r\n         },\r\n       },\r\n\r\n   Content-Length: 1047\r\n\r\n   eyJhbGciOiJSUzI1NiIsImNyZWF0ZWQiOjE2MTg4ODQ0NzUsImh0bSI6IlBPU1QiLCJ\\\r\n   raWQiOiJnbmFwLXJzYSIsInR5cCI6ImduYXAtYmluZGluZytqd3NkIiwidXJpIjoiaH\\\r\n   R0cHM6Ly9zZXJ2ZXIuZXhhbXBsZS5jb20vZ25hcCJ9.CnsKICAgICJhY2Nlc3NfdG9r\\\r\n   ZW4iOiB7CiAgICAgICAgImFjY2VzcyI6IFsKICAgICAgICAgICAgImRvbHBoaW4tbWV\\\r\n   0YWRhdGEiCiAgICAgICAgXQogICAgfSwKICAgICJpbnRlcmFjdCI6IHsKICAgICAgIC\\\r\n   Aic3RhcnQiOiBbInJlZGlyZWN0Il0sCiAgICAgICAgImZpbmlzaCI6IHsKICAgICAgI\\\r\n   CAgICAgIm1ldGhvZCI6ICJyZWRpcmVjdCIsCiAgICAgICAgICAgICJ1cmkiOiAiaHR0\\\r\n   cHM6Ly9jbGllbnQuZm9vL2NhbGxiYWNrIiwKICAgICAgICAgICAgIm5vbmNlIjogIlZ\\\r\n   KTE82QTRDQVlMQlhIVFIwS1JPIgogICAgICAgIH0KICAgIH0sCiAgICAiY2xpZW50Ij\\\r\n   ogewogICAgICAicHJvb2YiOiAiandzIiwKICAgICAgImtleSI6IHsKICAgICAgICAia\\\r\n   ndrIjogewogICAgICAgICAgICAia2lkIjogImduYXAtcnNhIiwKICAgICAgICAgICAg\\\r\n   Imt0eSI6ICJSU0EiLAogICAgICAgICAgICAiZSI6ICJBUUFCIiwKICAgICAgICAgICA\\\r\n   gImFsZyI6ICJSUzI1NiIsCiAgICAgICAgICAgICJuIjogImhZT0otWE9LSVNkTU1TaG\\\r\n   5fRzRXOW0yMG1UMFZXdFFCc21CQmtJMmNtUnQ0QWk4QmZZZEhzRnpBdFlLT2pwQlIxU\\\r\n   nBLcEptVkt4SUdOeTBnNlozYWQyWFlzaDhLb3dseVZ5OElrWjhOTXdTcmNVSUJaR1lY\\\r\n   akhwd2p6dmZHdlhIXzVLSmxuUjNfdVJVcDRaNFVqazJiQ2FLZWdEbjExVjJ2eEU0MWh\\\r\n   xYVBVbmhSWnhlMGpSRVRkZHpzRTNtdTFTSzhkVENST2p3VWwxNG1VTm84aVRyVG00bj\\\r\n   BxRGFkejhCa1BvLXV2NEJDMGJ1blMwSzNiQV8zVWdWcDd6QmxRRm9GbkxUTzJ1V3Bfb\\\r\n   XVMRVdHbDY3Z0JxOU1PM2JyS1hmR2hpM2tPenl3endQVHVxLWNWUUR5RU43YUwwU3hD\\\r\n   YjNIYzRJZHFEYU1nOHFIVXlPYnBQaXREUSIKICAgICAgICB9CiAgICAgIH0KICAgICA\\\r\n   gImRpc3BsYXkiOiB7CiAgICAgICAgIm5hbWUiOiAiTXkgQ2xpZW50IERpc3BsYXkgTm\\\r\n   FtZSIsCiAgICAgICAgInVyaSI6ICJodHRwczovL2NsaWVudC5mb28vIgogICAgICB9L\\\r\n   AogICAgfSwKICAgICJzdWJqZWN0IjogewogICAgICAgICJmb3JtYXRzIjogWyJpc3Nf\\\r\n   c3ViIiwgIm9wYXF1ZSJdCiAgICB9Cn0K.MwNoVMQp5hVxI0mCs9LlOUdFtkDXaA1_eT\\\r\n   vOXq7DOGrtDKH7q4vP2xUq3fH2jRAZqnobo0WdPP3eM3NH5QUjW8pa6_QpwdIWkK7r-\\\r\n   u_52puE0lPBp7J4U2w4l9gIbg8iknsmWmXeY5F6wiGT8ptfuEYGgmloAJd9LIeNvD3U\\\r\n   LW2h2dz1Pn2eDnbyvgB0Ugae0BoZB4f69fKWj8Z9wvTIjk1LZJN1PcL7_zT8Lrlic9a\\\r\n   PyzT7Q9ovkd1s-4whE7TrnGUzFc5mgWUn_gsOpsP5mIIljoEEv-FqOW2RyNYulOZl0Q\\\r\n   8EnnDHV_vPzrHlUarbGg4YffgtwkQhdK72-JOxYQ",
+    "correct_text": "(In the JSON object:)\r\n         },\r\n         \"display\": {\r\n           \"name\": \"My Client Display Name\",\r\n           \"uri\": \"https://client.foo/\"\r\n         }\r\n       },\r\n\r\n   Content-Length: 1915\r\n\r\n   eyJhbGciOiJSUzI1NiIsImNyZWF0ZWQiOjE2MTg4ODQ0NzUsImh0bSI6IlBPU1QiLCJr\\\r\n   aWQiOiJnbmFwLXJzYSIsInR5cCI6ImduYXAtYmluZGluZy1qd3MiLCJ1cmkiOiJodH\\\r\n   RwczovL3NlcnZlci5leGFtcGxlLmNvbS9nbmFwIn0.ewogICAgImFjY2Vzc190b2tl\\\r\n   biI6IHsKICAgICAgICAiYWNjZXNzIjogWwogICAgICAgICAgICAiZG9scGhpbi1tZX\\\r\n   RhZGF0YSIKICAgICAgICBdCiAgICB9LAogICAgImludGVyYWN0IjogewogICAgICAg\\\r\n   ICJzdGFydCI6IFsicmVkaXJlY3QiXSwKICAgICAgICAiZmluaXNoIjogewogICAgIC\\\r\n   AgICAgICAibWV0aG9kIjogInJlZGlyZWN0IiwKICAgICAgICAgICAgInVyaSI6ICJo\\\r\n   dHRwczovL2NsaWVudC5mb28vY2FsbGJhY2siLAogICAgICAgICAgICAibm9uY2UiOi\\\r\n   AiVkpMTzZBNENBWUxCWEhUUjBLUk8iCiAgICAgICAgfQogICAgfSwKICAgICJjbGll\\\r\n   bnQiOiB7CiAgICAgICJrZXkiOiB7CiAgICAgICAgInByb29mIjogImp3cyIsCiAgIC\\\r\n   AgICAgImp3ayI6IHsKICAgICAgICAgICAgImtpZCI6ICJnbmFwLXJzYSIsCiAgICAg\\\r\n   ICAgICAgICJrdHkiOiAiUlNBIiwKICAgICAgICAgICAgImUiOiAiQVFBQiIsCiAgIC\\\r\n   AgICAgICAgICJhbGciOiAiUlMyNTYiLAogICAgICAgICAgICAibiI6ICJoWU9KLVhP\\\r\n   S0lTZE1NU2huX0c0VzltMjBtVDBWV3RRQnNtQkJrSTJjbVJ0NEFpOEJmWWRIc0Z6QX\\\r\n   RZS09qcEJSMVJwS3BKbVZLeElHTnkwZzZaM2FkMlhZc2g4S293bHlWeThJa1o4Tk13\\\r\n   U3JjVUlCWkdZWGpIcHdqenZmR3ZYSF81S0psblIzX3VSVXA0WjRVamsyYkNhS2VnRG\\\r\n   4xMVYydnhFNDFocWFQVW5oUlp4ZTBqUkVUZGR6c0UzbXUxU0s4ZFRDUk9qd1VsMTRt\\\r\n   VU5vOGlUclRtNG4wcURhZHo4QmtQby11djRCQzBidW5TMEszYkFfM1VnVnA3ekJsUU\\\r\n   ZvRm5MVE8ydVdwX211TEVXR2w2N2dCcTlNTzNicktYZkdoaTNrT3p5d3p3UFR1cS1j\\\r\n   VlFEeUVON2FMMFN4Q2IzSGM0SWRxRGFNZzhxSFV5T2JwUGl0RFEiCiAgICAgICAgfQ\\\r\n   ogICAgICB9LAogICAgICAiZGlzcGxheSI6IHsKICAgICAgICAibmFtZSI6ICJNeSBD\\\r\n   bGllbnQgRGlzcGxheSBOYW1lIiwKICAgICAgICAidXJpIjogImh0dHBzOi8vY2xpZW\\\r\n   50LmZvby8iCiAgICAgIH0KICAgIH0sCiAgICAic3ViamVjdCI6IHsKICAgICAgICAi\\\r\n   Zm9ybWF0cyI6IFsiaXNzX3N1YiIsICJvcGFxdWUiXQogICAgfQp9.CnXtVpV_snGUs\\\r\n   rMpaKEksnXm6sahRhqmQe_TW0n7pK6ZCF35sD5eM_RLLdCIC8krP9Vq1FbeRjRsheW\\\r\n   AQhi2ANJfTihhsTnqbCIU5cwxZlCzt8yIpV8NyHOgNMYpo8oEeYWlqgKLqsU5DF8W2\\\r\n   5an2J-_TfHPgiUPbK8cD12Jm761htD36p1RXhWJn2tLKDYEn0XoAuvExgfvAKwR7YK\\\r\n   FIs2_Cbxt_7h_0CpxLhldLCVE_A4-SPHCnBprEU9nTUF8J6ob_jM17sKWxeTjNTghf\\\r\n   7I1i5ZpFk1lnZVLV7vPcUHfRxe3DdosQxrW5KqNhQtCrISY0MdmcEELwzsLRvIC1A",
+    "notes": "The encoded header says typ \"gnap-binding+jwsd\"; the text requires \"gnap-binding-jws\". The payload is an older body and not valid JSON. Content-Length counted the payload, not the JWS sent. The typ error is also in issue 537.",
+    "submit_date": "2026-12-23",
+    "submitter_name": "Brad Yuan",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:39:22"
+  },
+  {
+    "errata_id": "9444",
+    "doc-id": "RFC9635",
+    "errata_status_code": "Reported",
+    "errata_type_code": "Technical",
+    "section": "7.3.1.1",
+    "orig_text": "\"signature\";key=\"old-key\": :YdDJjDn2Sq8FR82e5IcOLWmmf6wILoswlnRcz+n\\\r\n     M+e8xjFDpWS2YmiMYDqUdri2UiJsZx63T1z7As9Kl6HTGkQ==:",
+    "correct_text": "\"signature\";key=\"old-key\": :vN4IKYsJl2RLFe+tYEm4dHM4R4BToqx5D2FfH4ge\\\r\n     5WOkgxodI2QRrjB8rysvoSEGvAfiVJOWsGcPD1lU639Amw==:",
+    "notes": "The old-key signature in this signature base differs from the one in both HTTP messages, which is what a verifier would use. The new-key signature could not be checked: its key is truncated in the RFC.",
+    "submit_date": "2026-12-23",
+    "submitter_name": "Brad Yuan",
+    "verifier_id": "",
+    "verifier_name": null,
+    "update_date": "2026-12-24 14:39:39"
   }
 ]
