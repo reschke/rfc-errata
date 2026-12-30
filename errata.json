@@ -123782,17 +123782,17 @@
   {
     "errata_id": "9438",
     "doc-id": "RFC10096",
-    "errata_status_code": "Reported",
+    "errata_status_code": "Rejected",
     "errata_type_code": "Technical",
     "section": "Appendix A, Figure 8",
     "orig_text": "\"last-adv-source\": \"fe80::11\",",
     "correct_text": "\"last-adv-source\": \"fe80::12\",",
-    "notes": "last-adv-source is fe80::11 which is Router 1's own address. A router doesn't receive its own advertisements. It should be fe80::12 (Router 2).\r\n\r\nThis was carried over from RFC 8347 and isn't covered by erratum 9355.",
+    "notes": "last-adv-source is fe80::11 which is Router 1's own address. A router doesn't receive its own advertisements. It should be fe80::12 (Router 2).\r\n\r\nThis was carried over from RFC 8347 and isn't covered by erratum 9355.\r\n\r\n==== AD review ====\r\nI agree with Acee who reviewed this errata. If you take the \"last-adv-source\" in context, the state of the VRRP instance is \"active\". So, any implementation that receives its own advertisements would in fact have itself as the last received source.",
     "submit_date": "2026-12-21",
     "submitter_name": "Paul Aitken",
     "verifier_id": "",
-    "verifier_name": null,
-    "update_date": "2026-12-24 14:36:20"
+    "verifier_name": "Jim Guichard",
+    "update_date": "2026-12-29 13:34:01"
   },
   {
     "errata_id": "9439",
